@@ -295,3 +295,18 @@ body:not([data-modular-page="home"]) [data-modular-component="footer"] {
   background-color: var(--theme-flesh-gold) !important;
   color: var(--theme-text-dark) !important;
 }
+/* =========================================================
+   DARK BLUE CONTACT / INFO BAND ABOVE FOOTER (FEES PAGE)
+   ========================================================= */
+.contact-info-bar,
+.contact-card-white,
+.section-about3 {
+  background-color: var(--theme-dark-blue, #343F64) !important;
+  color: var(--theme-surface-white, #ffffff) !important;
+}
+
+.contact-info-bar *,
+.contact-card-white *,
+.section-about3 * {
+  color: var(--theme-surface-white, #ffffff) !important;
+}
