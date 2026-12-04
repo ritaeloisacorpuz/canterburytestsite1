@@ -3,138 +3,373 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us - Power Tutorial</title>
     
-    <!-- Link External Stylesheet -->
+    <!-- Core SEO Meta Tags -->
+    <title>MOD Workforce | Small Business Tools and Resources</title>
+    <meta name="description" content="Tools and resources for small businesses: on-demand manpower, affordable suppliers, and step-by-step business setup guides.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Canonical Tag (Points to primary URL without .html) -->
+    <link rel="canonical" href="https://www.modworkforce.com/">
+
+    <!-- Social & LLM Preview Metadata (Open Graph) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="MOD Workforce | Small Business Tools and Resources">
+    <meta property="og:description" content="Tools and resources for small businesses: on-demand manpower, affordable suppliers, and step-by-step business setup guides.">
+    <meta property="og:url" content="https://www.modworkforce.com/">
+    <meta property="og:site_name" content="MOD Workforce">
+    <meta property="og:image" content="https://www.modworkforce.com/images/og-image.jpg">
+
+    <!-- Twitter / X Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MOD Workforce | Small Business Tools and Resources">
+    <meta name="twitter:description" content="Tools and resources for small businesses: on-demand manpower, affordable suppliers, and step-by-step business setup guides.">
+    <meta name="twitter:image" content="https://www.modworkforce.com/images/og-image.jpg">
+
+    <!-- Linked External Stylesheet -->
     <link rel="stylesheet" href="styles.css">
+
+    <!-- Schema.org Knowledge Graph / JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://www.modworkforce.com/#organization",
+          "name": "MOD Workforce",
+          "url": "https://www.modworkforce.com/",
+          "telephone": "+639564001626",
+          "email": "modworkforce@hawthorneconsultancymanila.com",
+          "priceRange": "$$",
+          "description": "Website for tools and resources for small businesses."
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.modworkforce.com/#website",
+          "url": "https://www.modworkforce.com/",
+          "name": "MOD Workforce",
+          "publisher": {
+            "@id": "https://www.modworkforce.com/#organization"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- Skeletal Layout & Positioning Rules (Bones Only) -->
+    <style>
+        /* Global Base Requirements for Modular Portability */
+        body, main, section, p, div, span, li, a {
+            font-size: max(1.15rem, 100%);
+            line-height: 1.6;
+        }
+
+        p {
+            text-align: justify;
+            margin-bottom: 1.25rem;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 1.5rem;
+        }
+
+        img, svg, video {
+            object-position: center;
+            object-fit: cover;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Section Containers */
+        .section-container {
+            padding: 4rem 8%;
+            max-width: 1200px;
+            margin: 0 auto;
+            box-sizing: border-box;
+        }
+
+        /* Section 1: Our Mission Layout */
+        .mission-grid {
+            display: grid;
+            grid-template-columns: 320px 1fr;
+            gap: 3.5rem;
+            align-items: center;
+            margin-top: 2rem;
+        }
+
+        .mission-image img {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+        }
+
+        .signature-block {
+            margin-top: 2rem;
+            text-align: right;
+        }
+
+        .signature-block strong {
+            display: block;
+            font-size: max(1.2rem, 105%);
+        }
+
+        .signature-block div {
+            font-size: max(1.15rem, 100%);
+            line-height: 1.4;
+        }
+
+        /* Section 2: Business Tools Horizontal Grid */
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+            margin-top: 2.5rem;
+        }
+
+        .tool-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .tool-avatar-wrapper {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-bottom: 1.25rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+.tool-avatar-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .tool-card h3 {
+            font-size: max(1.25rem, 110%);
+            margin-bottom: 0.25rem;
+            text-align: center;
+        }
+
+        .tool-subtitle {
+            font-size: max(1.15rem, 100%);
+            margin-bottom: 0.75rem;
+            text-align: center;
+        }
+
+        .tool-divider {
+            width: 40px;
+            height: 2px;
+            margin: 0.5rem auto 1rem auto;
+        }
+
+        .tool-description {
+            text-align: justify;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .tool-card .tool-link {
+            display: inline-block;
+            font-weight: bold;
+            text-decoration: none;
+            text-align: center;
+            line-height: 1.3;
+        }
+
+        /* Section 3: Learn More (Fluid Light Blue Block Canvas) */
+        .learn-more-block {
+            width: 100%;
+            padding: 4rem 8%;
+            box-sizing: border-box;
+            margin-top: 2rem;
+        }
+
+        .learn-more-content {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .learn-more-item {
+            margin-bottom: 2rem;
+        }
+
+        .learn-more-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .learn-more-question {
+            font-weight: bold;
+            font-size: max(1.3rem, 110%);
+            margin-bottom: 0.75rem;
+            text-align: left;
+        }
+
+        .learn-more-answer {
+            text-align: justify;
+            margin-bottom: 0;
+        }
+
+        /* Responsive Breakpoints for Tablets, Mobile & E-Readers */
+        @media screen and (max-width: 1024px) {
+            .tools-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 2.5rem 1.5rem;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .mission-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .mission-image img {
+                width: 220px;
+                height: 220px;
+            }
+
+            .signature-block {
+                text-align: center;
+            }
+
+            .tools-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .section-container, .learn-more-block {
+                padding: 3rem 5%;
+            }
+        }
+    </style>
 </head>
 <body>
 
-    <!-- Header Placeholder -->
+    <!-- Header Placeholder Container -->
     <div id="header-placeholder"></div>
 
-    <main class="main-content">
-
-        <!-- ==========================================
-             SECTION 1: ABOUT US HERO (Split View)
-        =========================================== -->
-        <section class="section-about1">
-            <div class="container">
-                <div class="text-center" style="margin-bottom: 40px;">
-                    <h1 class="page-title text-teal">About Us</h1>
-                    <div class="short-accent-line"></div>
+    <main>
+        <!-- Section 1: Our Mission -->
+        <section class="section-container">
+            <h2>Our Mission</h2>
+            <div class="mission-grid">
+                <div class="mission-image">
+                    <img src="images/logo-mod.png" alt="modworkforce-company">
                 </div>
-
-                <div class="flex-2-col">
-                    <div style="flex: 1;">
-                        <img src="images/about-child-drawing.jpg" alt="Child drawing with pencil" class="img-responsive" style="border-radius: 4px;">
-                    </div>
-                    <div style="flex: 1.2;">
-                        <h3 class="text-teal" style="margin-bottom: 15px;">This is who we are</h3>
-                        <p style="font-size: 0.95rem; line-height: 1.7; color: #444; margin-bottom: 15px;">
-                            We are parents, educators and business women alarmed at the declining English literacy and dropping proficiency in Math and Science. So, we banded together to help busy parents provide their kids with the skills they need to become who they dream to be in life — an Engineer, a Doctor, a Lawyer or maybe the first Filipino Nobel Prize winner? Or maybe the next best-selling author? The possibilities are unlimited.
-                        </p>
-                        <p style="font-size: 0.95rem; line-height: 1.7; color: #444; margin-bottom: 20px;">
-                            With this mission in mind, we formed a group of dedicated educators who derive deep satisfaction in helping your children achieve academic excellence — our Power Tutors.<br><br>
-                            Our Power Tutors will design and tailor your academic program to meet your child's specific needs. We will assess your child's learning style and chart his learning milestones appropriate to his skills and capabilities.
-                        </p>
-
-                        <h3 class="text-teal" style="margin-bottom: 10px;">Our Commitment</h3>
-                        <p style="font-size: 0.95rem; line-height: 1.7; color: #444;">
-                            We are dedicated to providing top-notch tutorial services to students from grade school to college. With a strong focus on academic excellence, we offer personalized tutorial to meet the unique learning needs of each student. Our team of experienced educators is passionate about helping your child succeed.
-                        </p>
+                <div class="mission-text">
+                    <p>I am perfect - to run this site, that is. </p>
+                    <p> Having been an employee for almost three decades, I know how it is to be a salaryman. From the 3 hour commute to the career planning, I have learned everything there is about being an employee. I know how it is to move around in corporate life and build your skills and that’s how I understand both the utility of human capital and the apt compensation for time, effort and skills. More importantly, I know how it is to be an employee --- to wait for payday so that your bills can be paid with the full knowledge that the funds are finite but your bills are not.</p>
+                    <p>But at the same time, having a master’s degree in business and a thriving consultancy has me fully aware of an entrepreneur’s constraints, so I have a pretty good grasp of the business from an owner’s perspective, too.</p> 
+                    <p>Now, somewhere in between is the correct middleground between what is fair, which is workable and how it can be executed. </p>
+                    <p>Pack all that life experience together, put it in the pocket of a striving entrepreneur with no access to capital, no family connections or legacy to lean on --- just his skills --- and you have the perfect person to run a website that caters to small business people who wants to make it from the same starting point – from square one, at ground zero.</p>
+                    <p>Welcome to MODWorkforce.com. </p>
+                    
+                    <div class="signature-block">
+                        <strong>Rita Reyes, Admin & ESG Unit Head</strong>
+                        <div>Hawthorne Consultancy</div>
+                        <div>FOR INQUIRIES: admin@hawthorneconsultancymanila.com</div>
+                        <div>+632 956 400 1626</div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ==========================================
-             SECTION 2: MEET THE TEAM LEADERS (3 Columns)
-        =========================================== -->
-        <section class="section-about2" style="background-color: var(--bg-light-gray);">
-            <div class="container">
-                <div class="text-center" style="margin-bottom: 40px;">
-                    <h2 class="section-title text-teal">Meet the Team Leaders</h2>
-                    <p style="color: var(--text-muted); font-size: 0.95rem;">Get to know the leadership behind Power Tutorial.</p>
-                    <div class="short-accent-line"></div>
+        <!-- Section 2: Business Tools -->
+        <section class="section-container">
+            <h2>The MOD Workforce Business Tools</h2>
+            <div class="tools-grid">
+                <!-- Tool 1 -->
+                <div class="tool-card">
+                    <div class="tool-avatar-wrapper">
+                        <img src="images/laptopimage3.jpg" alt="free-website-builder">
+                    </div>
+                    <h3>Free Website Builder</h3>
+                    <div class="tool-subtitle">Business Tool #1</div>
+                    <div class="tool-divider"></div>
+                    <div class="tool-description">In the information age, internet presence is a must but you don't have to spend a cent to have one. Use our free website builder and you can immediately have a simple brochure website at no cost to you.</div>
+                    <a href="website-builder.html" class="tool-link">Go to the Website Builder Application</a>
                 </div>
 
-                <div class="grid-3-col">
-
-                    <!-- Leader 1: Angelica -->
-                    <div class="team-card">
-                        <div class="member-photo-wrap">
-                            <img src="images/leader-angelica.jpg" alt="Teacher Angelica" class="img-responsive gray-portrait">
-                        </div>
-                        <div class="card-body-green">
-                            <h3 class="member-name">Teacher Angelica</h3>
-                            <p class="member-role text-teal">Team Leader: Biology</p>
-                            <p class="member-bio">
-                                Angelica heads the roster of Biology tutors. As a registered microbiologist from the University of Santo Tomas, she is a credible authority in crafting advanced curriculum in Biology. She has the ability to simplify complex processes and difficult concepts into easily understandable material that allow students to grasp the topic immediately and with the least effort.
-                            </p>
-                        </div>
+                <!-- Tool 2 -->
+                <div class="tool-card">
+                    <div class="tool-avatar-wrapper">
+                        <img src="images/calculator.jpg" alt="business-calculator">
                     </div>
+                    <h3>Business Calculators</h3>
+                    <div class="tool-subtitle">Business Tool #2</div>
+                    <div class="tool-divider"></div>
+                    <div class="tool-description">You don't need a business degree to set up a business, you just need to know your numbers. Know just how much you can spend, when a cost is too much and when an investment is worth the expense.</div>
+                    <a href="calculator.html" class="tool-link">Go to the Business Calculators</a>
+                </div>
 
-                    <!-- Leader 2: Elisha -->
-                    <div class="team-card">
-                        <div class="member-photo-wrap">
-                            <img src="images/leader-elisha.jpg" alt="Engineer Elisha" class="img-responsive gray-portrait">
-                        </div>
-                        <div class="card-body-green">
-                            <h3 class="member-name">Engineer Elisha</h3>
-                            <p class="member-role text-teal">Team Leader: Physics, Geometry, Algebra</p>
-                            <p class="member-bio">
-                                Licensed Civil Engineer Elisha is a verifiable savant in all Mathematics subjects and is also more than qualified to teach Physics both in theory and practical application. She can craft specialized curriculum for advance students to give them an edge in their college careers. At the same time, she can also prepare customized tutorial materials for academically-challenged students.
-                            </p>
-                        </div>
+                <!-- Tool 3 -->
+                <div class="tool-card">
+                    <div class="tool-avatar-wrapper">
+                        <img src="images/instructor.jpg" alt="employee-training">
                     </div>
+                    <h3>Employee Training</h3>
+                    <div class="tool-subtitle">Business Tool #3</div>
+                    <div class="tool-divider"></div>
+                    <div class="tool-description">Run a quick e-Training for your employees. If you're a small businessman just starting out, you can hire undergrads and high school graduates, but you have to learn to identify and differentiate a diamond in the rough from a dead wood.</div>
+                    <a href="training.html" class="tool-link">Go to the Employee Training Page</a>
+                </div>
 
-                    <!-- Leader 3: Dana -->
-                    <div class="team-card">
-                        <div class="member-photo-wrap">
-                            <img src="images/leader-dana.jpg" alt="Teacher Dana" class="img-responsive gray-portrait">
-                        </div>
-                        <div class="card-body-green">
-                            <h3 class="member-name">Teacher Dana</h3>
-                            <p class="member-role text-teal">Team Leader: Chemistry & English</p>
-                            <p class="member-bio">
-                                Teacher Dana is a PRC licensed Chemist and PRC licensed teacher (LET passer). She also has special TESOL and TEFL certificates to teach English. Her certifiable fluency and excellent grammar makes her an authority in designing the best English training exercises for optimal results. In addition to this, her solid background in Chemistry also makes her a legit facilitator of specialized Chemistry tutorials.
-                            </p>
-                        </div>
+                <!-- Tool 4 -->
+                <div class="tool-card">
+                    <div class="tool-avatar-wrapper">
+                        <img src="images/laptopimage2.jpg" alt="business-set-up">
                     </div>
-
+                    <h3>Business Set-up</h3>
+                    <div class="tool-subtitle">Business Tool #4</div>
+                    <div class="tool-divider"></div>
+                    <div class="tool-description">Setting up a business need not be complicated. It's tougher than being an employee but with the right guidance, anyone with resilience, some streetsmart and discipline can do it. Let us help you here.</div>
+                    <a href="guide.html" class="tool-link">Go to the Guide to Setting up your Business Page</a> 
                 </div>
             </div>
         </section>
 
-        <!-- ==========================================
-             SECTION 3: CONTACT FLATLAY CARD
-        =========================================== -->
-        <section class="section-about3" style="background-image: url('images/bg-flatlay-desk.jpg');">
-            <div class="container flex-center">
-                <div class="contact-card-white">
-                    <div class="contact-col">
-                        <span class="contact-label">Call</span>
-                        <span class="contact-value font-bold">0956-400-1626</span>
-                    </div>
-                    <div class="contact-col">
-                        <span class="contact-label">Email</span>
-                        <a href="mailto:powertutorial@hawthorneconsultancymanila.com" class="contact-value font-bold text-teal">powertutorial@hawthorneconsultancymanila.com</a>
-                    </div>
-                    <div class="contact-col">
-                        <span class="contact-label">Follow</span>
-                        <a href="#" class="contact-value font-bold text-teal">Facebook</a>
-                    </div>
+        <!-- Section 3: Learn More Block (Entire Fluid Light Blue Background) -->
+        <section class="learn-more-block">
+            <div class="learn-more-content">
+                <h1>Learn More about MOD Workforce</h1>
+                <div class="learn-more-item">
+                    <div class="learn-more-question">What is MOD Workforce?</div>
+                    <p class="learn-more-answer">
+                        MOD Workforce is a website for small business owners and entrepreneurs who are planning to or are already running a small business. This website offers solutions and alternatives that will assist in making their entrepreneurial journey quicker and easier. We tackle the unique needs of small business owners that are grossly different from conglomerates and established corporations so that we can offer the appropriate fix for every need they might have.
+                    </p>
+                </div>
+                <div class="learn-more-item">
+                    <div class="learn-more-question">What is the MOD Workforce formula?</div>
+                    <p class="learn-more-answer">
+                        The MOD Workforce formula is "Modularization". The formula for success in entrepreneurship when you are not wealthy nor well-connected is proper scaling. Here at MOD Workforce, that is our cornerstone --- We believe that "Modularizing" the availment of services, supplies and manpower is the key to allowing an entrepreneur to scale their business in pace with their growth. It is the only way to avoid bankruptcy before a small businessman achieves the flow of profits they need to be able to make that jump into the big leagues.
+                    </p>
+                </div>
+                <div class="learn-more-item">
+                    <div class="learn-more-question">How can MOD Workforce implement this formula for success?</div>
+                    <p class="learn-more-answer">
+                        In MOD Workforce, we scour the job market and the business ecosystem to compile, organize and put together the resources you need to make your business work. From business set-up to manpower hiring and training, institutionalization of business operations and supplier sourcing, we will provide it to you at the click of a mouse.
+                    </p>
                 </div>
             </div>
         </section>
-
     </main>
 
-    <!-- Footer Placeholder -->
+    <!-- Footer Placeholder Container -->
     <div id="footer-placeholder"></div>
 
-    <!-- Dynamic Loader Script -->
+    <!-- Component Loader Script -->
     <script src="include.js"></script>
+
 </body>
 </html>
