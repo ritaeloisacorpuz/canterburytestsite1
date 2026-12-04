@@ -296,17 +296,15 @@ body:not([data-modular-page="home"]) [data-modular-component="footer"] {
   color: var(--theme-text-dark) !important;
 }
 /* =========================================================
-   DARK BLUE CONTACT / INFO BAND ABOVE FOOTER (FEES PAGE)
+   DARK BLUE CONTACT BAR ON FAQS PAGE (.faq-contact-bar)
    ========================================================= */
-.contact-info-bar,
-.contact-card-white,
-.section-about3 {
+.faq-contact-bar {
   background-color: var(--theme-dark-blue, #343F64) !important;
   color: var(--theme-surface-white, #ffffff) !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.15) !important;
 }
 
-.contact-info-bar *,
-.contact-card-white *,
-.section-about3 * {
+.faq-contact-bar .faq-contact-label,
+.faq-contact-bar .faq-contact-value {
   color: var(--theme-surface-white, #ffffff) !important;
 }
