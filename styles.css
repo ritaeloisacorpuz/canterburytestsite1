@@ -262,3 +262,36 @@ footer a,
     box-shadow: none;
   }
 }
+/* =========================================================
+   WHITE CONTENT AREA BETWEEN HEADER & FOOTER ON OTHER PAGES
+   (Keeps Home Page Dark Blue Theme Intact)
+   ========================================================= */
+body:not([data-modular-page="home"]),
+body:not([data-modular-page="home"]) main,
+body:not([data-modular-page="home"]) .main-content,
+body:not([data-modular-page="home"]) .main-container,
+body:not([data-modular-page="home"]) .container {
+  background-color: var(--theme-surface-white) !important;
+  color: var(--theme-text-dark) !important;
+}
+
+body:not([data-modular-page="home"]) p,
+body:not([data-modular-page="home"]) li,
+body:not([data-modular-page="home"]) span:not(.social-icon),
+body:not([data-modular-page="home"]) h1,
+body:not([data-modular-page="home"]) h2,
+body:not([data-modular-page="home"]) h3,
+body:not([data-modular-page="home"]) h4,
+body:not([data-modular-page="home"]) h5,
+body:not([data-modular-page="home"]) h6 {
+  color: var(--theme-text-dark) !important;
+}
+
+/* Re-apply flesh band & footer colors so they are never overridden */
+body:not([data-modular-page="home"]) .academy-banner,
+body:not([data-modular-page="home"]) footer,
+body:not([data-modular-page="home"]) .site-footer,
+body:not([data-modular-page="home"]) [data-modular-component="footer"] {
+  background-color: var(--theme-flesh-gold) !important;
+  color: var(--theme-text-dark) !important;
+}
