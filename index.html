@@ -3,22 +3,327 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Canterbury Global Academy | Home</title>
+
+  <!-- Core SEO Meta Tags -->
+  <title>MOD Workforce | Small Business Tools and Resources</title>
+  <meta name="description" content="Tools and resources for small businesses: on-demand manpower, affordable suppliers, and step-by-step business setup guides.">
+  <meta name="robots" content="index, follow">
+
+  <!-- Canonical Tag (Points to primary URL without .html) -->
+  <link rel="canonical" href="https://www.modworkforce.com/">
+
+  <!-- Social & LLM Preview Metadata (Open Graph) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MOD Workforce | Small Business Tools and Resources">
+  <meta property="og:description" content="Tools and resources for small businesses: on-demand manpower, affordable suppliers, and step-by-step business setup guides.">
+  <meta property="og:url" content="https://www.modworkforce.com/">
+  <meta property="og:site_name" content="MOD Workforce">
+  <meta property="og:image" content="https://www.modworkforce.com/images/og-image.jpg">
+
+  <!-- Twitter / X Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MOD Workforce | Small Business Tools and Resources">
+  <meta name="twitter:description" content="Tools and resources for small businesses: on-demand manpower, affordable suppliers, and step-by-step business setup guides.">
+  <meta name="twitter:image" content="https://www.modworkforce.com/images/og-image.jpg">
+
+  <!-- Stylesheet -->
   <link rel="stylesheet" href="styles.css">
+
+  <!-- Schema.org Knowledge Graph / JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://www.modworkforce.com/#organization",
+        "name": "MOD Workforce",
+        "url": "https://www.modworkforce.com/",
+        "telephone": "+639564001626",
+        "email": "modworkforce@hawthorneconsultancymanila.com",
+        "priceRange": "$$",
+        "description": "Website for tools and resources for small businesses."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.modworkforce.com/#website",
+        "url": "https://www.modworkforce.com/",
+        "name": "MOD Workforce",
+        "publisher": {
+          "@id": "https://www.modworkforce.com/#organization"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Page Structure, Layout & Font Sizes Only (Min Font Size: 1.10rem; No Colors or Font Families) -->
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      text-align: center;
+      line-height: 1.35;
+    }
+
+    p {
+      text-align: justify;
+      line-height: 1.65;
+      font-size: 1.10rem;
+      margin-bottom: 16px;
+    }
+
+    img {
+      display: block;
+      object-position: center;
+    }
+
+    .main-content {
+      width: 100%;
+    }
+
+    /* Hero Section (Unchanged from Top Through Sub-Banner) */
+    .hero-section {
+      position: relative;
+      min-height: 720px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: flex-end;
+      padding: 80px 60px 40px 60px;
+      overflow: hidden;
+    }
+
+    .hero-overlay-card {
+      max-width: 340px;
+      padding: 25px 30px;
+      margin-top: 40px;
+      text-align: center;
+    }
+
+    .hero-overlay-card .card-subtitle {
+      font-size: 1.10rem;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+    }
+
+    .hero-overlay-card p {
+      font-size: 1.10rem;
+      margin-bottom: 12px;
+    }
+
+    .hero-social-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 15px;
+      width: 340px;
+      padding: 10px 20px;
+      font-size: 1.10rem;
+      letter-spacing: 1px;
+    }
+
+    .social-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      text-decoration: none;
+      font-size: 1.10rem;
+    }
+
+    /* Academy Sub-Banner (Flesh / Tan Band) */
+    .academy-banner {
+      text-align: center;
+      padding: 25px 20px;
+    }
+
+    .subbanner-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 25px;
+      margin-bottom: 10px;
+    }
+
+    .subbanner-btn {
+      text-decoration: none;
+      font-size: 1.55rem;
+      padding: 4px 6px;
+    }
+
+    .subbanner-btn:hover,
+    .subbanner-btn.active {
+      text-decoration: underline;
+    }
+
+    .academy-banner p {
+      text-align: center;
+      font-size: 1.10rem;
+      margin-top: 10px;
+      margin-bottom: 0;
+    }
+
+    /* Below Sub-Banner: Layout Matches Screenshot 3 */
+    .hawthorne-news-wrapper {
+      width: 100%;
+      padding: 45px 20px 60px;
+    }
+
+    .hawthorne-news-section {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .hawthorne-news-title {
+      font-size: 2.0rem;
+      margin-bottom: 28px;
+    }
+
+    .hawthorne-two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: stretch;
+      width: 100%;
+    }
+
+    .hawthorne-col-light {
+      padding: 34px 32px;
+    }
+
+    .hawthorne-col-dark {
+      padding: 34px 32px 38px;
+    }
+
+    .hawthorne-col-light h3,
+    .hawthorne-col-dark h3 {
+      font-size: 1.25rem;
+      max-width: 340px;
+      margin: 0 auto 18px;
+    }
+
+    .hawthorne-col-light p,
+    .hawthorne-col-dark p,
+    .hawthorne-inner-white p {
+      font-size: 1.10rem;
+      margin-bottom: 16px;
+    }
+
+    .hawthorne-center-link {
+      text-align: center !important;
+      font-size: 1.10rem !important;
+      margin: 14px 0 18px !important;
+    }
+
+    .hawthorne-pr-link,
+    .hawthorne-light-link {
+      font-size: 1.10rem;
+      text-decoration: underline;
+      word-break: break-word;
+    }
+
+    .hawthorne-media-box {
+      margin: 16px 0 14px;
+      text-align: center;
+    }
+
+    .hawthorne-media-box img {
+      width: 100%;
+      max-width: 360px;
+      height: auto;
+      max-height: 260px;
+      object-fit: cover;
+      margin: 0 auto;
+    }
+
+    .hawthorne-caption {
+      display: block;
+      text-align: center;
+      font-size: 1.10rem;
+      margin-top: 6px;
+    }
+
+    .hawthorne-video-box {
+      position: relative;
+      margin: 18px 0 18px;
+      overflow: hidden;
+      width: 100%;
+    }
+
+    .hawthorne-video-box img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .hawthorne-play-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      padding-left: 3px;
+    }
+
+    .hawthorne-inner-white {
+      padding: 28px 24px 26px;
+      margin-top: 26px;
+    }
+
+    .hawthorne-inner-white h3 {
+      font-size: 1.25rem;
+      max-width: 320px;
+      margin: 0 auto 10px;
+    }
+
+    .hawthorne-brands-heading {
+      font-size: 1.15rem;
+      margin: 22px 0 12px;
+    }
+
+    .hawthorne-brands-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .hawthorne-brands-row img {
+      width: 104px;
+      height: 104px;
+      object-fit: contain;
+      padding: 6px;
+    }
+  </style>
 </head>
-<body>
+<body data-modular-page="home">
   <!-- Header Placeholder -->
   <div id="header-placeholder"></div>
-  
+
   <!-- MAIN PAGE CONTENT -->
   <main class="main-content">
-    
+
     <!-- Hero Banner Section -->
     <section class="hero-section">
       <div class="hero-overlay-card">
         <h3 class="card-subtitle">GOLD STANDARD</h3>
         <p>Acquire English fluency in the easiest, fastest way with Canterbury Academy's customized English Proficiency curriculum.</p>
-        <p>We offer individualized assessment, tailor-fit curriculum and an English Language training plan guaranteed to achieve the level of English proficiency you need in the shortest time & easiest way possible.</p>
+        <p>We offer individualized assessment, tailor-fit curriculum and an English Language training plan guaranteed to achieve the level of English proficiency you need in the shortest time &amp; easiest way possible.</p>
       </div>
       <div class="hero-social-bar">
         <span>FOLLOW US</span>
@@ -40,48 +345,62 @@
     </section>
 
     <!-- News & Updates Section (The Latest @ Hawthorne) -->
-    <div class="news-section-wrapper">
-      <section class="news-section">
-        <h2 class="section-title">The Latest @ Hawthorne</h2>
-        <div class="news-container">
+    <div class="hawthorne-news-wrapper">
+      <section class="hawthorne-news-section">
+        <h2 class="hawthorne-news-title">The Latest @ Hawthorne</h2>
+
+        <div class="hawthorne-two-col">
           <!-- Left Column: MOD Platform Release -->
-          <div class="news-card">
+          <div class="hawthorne-col-light">
             <h3>Exemplary signs up as Client-Partner in Hawthorne Consultancy's MOD platform</h3>
-            
-            <div class="image-box">
+
+            <div class="hawthorne-media-box">
               <img src="images/mod-signing.jpg" alt="MOD Contract Signing">
-              <span class="caption">MOD Contract Signing</span>
+              <span class="hawthorne-caption">MOD Contract Signing</span>
             </div>
-            <p><a href="#" class="pr-link">View the PR Release-IMAGE</a></p>
-            <p>Arleen Ayala engaged Hawthorne Consultancy to aggregate, brand and promote her company's cleaning services under the MOD platform last April 23, 2026. Hawthorne Consultancy's Lead Consultant, Eloisa Corpuz, has since developed the Maid-on-Demand brand of cleaning service with its main platform housed in the <a href="https://www.modworkforce.com" target="_blank">www.modworkforce.com</a> website. Arleen's Exemplary Cleaning Services will pilot this program and be the pioneer service provider in this platform, making every home clean and cozy for the modern Filipino family.</p>
+
+            <p class="hawthorne-center-link"><a href="#" class="hawthorne-pr-link">View the PR Release-IMAGE</a></p>
+
+            <p>Arleen Ayala engaged Hawthorne Consultancy to aggregate, brand and promote her company's cleaning services under the MOD platform last April 23, 2026. Hawthorne Consultancy's Lead Consultant, Eloisa Corpuz, has since developed the Maid-on-Demand brand of cleaning service with its main platform housed in the <a href="https://www.modworkforce.com" target="_blank" rel="noopener noreferrer">www.modworkforce.com</a> website. Arleen's Exemplary Cleaning Services will pilot this program and be the pioneer service provider in this platform, making every home clean and cozy for the modern Filipino family.</p>
+
             <p>The service is the first of its kind in the Philippines which offers trustworthy and professionalized cleaning services that guarantee high-quality and efficient service with just one click or call. This cleaning service's inception was brought on by the rising salary of a stay-in maid and the peripheral costs of keeping one, like the maid's consumption of food and electricity as well as the provision of other mandated government contributions. It also addresses the varying concerns on safety when you let in a stranger into the house. With Maid-on-Demand, these cost and security concerns are addressed while still allowing the modern Filipino family to pursue their individual career, school and personal goals unimpeded by the mundane tasks of housekeeping. Maid-on-Demand allows the modern Filipino family to reserve their time, energy and focus on achieving their goals and enjoying their lives without incurring too much expense or having to let in a stranger into their home.</p>
-            <p>Maid-on-Demand is the answer to optimal living in the MODern world. Contact us today or visit the platform at <a href="https://www.modworkforce.com" target="_blank">www.modworkforce.com</a> to start living your life to the fullest.</p>
-            <p><a href="#" class="pr-link">View the PR Release-LINK</a></p>
-            <div class="image-box">
+
+            <p>Maid-on-Demand is the answer to optimal living in the MODern world. Contact us today or visit the platform at <a href="https://www.modworkforce.com" target="_blank" rel="noopener noreferrer">www.modworkforce.com</a> to start living your life to the fullest.</p>
+
+            <p class="hawthorne-center-link"><a href="#" class="hawthorne-pr-link">View the PR Release-LINK</a></p>
+
+            <div class="hawthorne-media-box">
               <img src="images/cleaner-portrait.jpg" alt="MOD Cleaner">
             </div>
           </div>
-          
+
           <!-- Right Column: Power Tutorial & myBiblioteque -->
-          <div class="news-card dark-card">
+          <div class="hawthorne-col-dark">
             <h3>Power Tutorial, Hawthorne's First Brand, join hands with Alliance Academie</h3>
-            
-            <div class="video-box">
+
+            <div class="hawthorne-video-box">
               <img src="images/power-tutorial-video.jpg" alt="Power Tutorial Video Preview">
-              <div class="play-button">&#9658;</div>
+              <div class="hawthorne-play-btn">&#9658;</div>
             </div>
+
             <p>Power Tutorial, an online directory of academic tutors, can be found online offering a wide range of customized curriculum. From Reading programs for toddlers to College thesis assistance, Power Tutorial aims to bring academic experts within convenient reach of busy Filipino parents. It now partnered with Alliance Academie, an association of tutors that aims to professionalize the field of educational assistance.</p>
-            <p><a href="#" class="light-link">Visit the Power Tutorial Website</a></p>
-            <div class="white-card-inner">
-              <h3 class="dark-text">Hawthorne Consultancy launches the myBiblioteque eTraining Platform</h3>
-              <p class="small-center"><a href="#" class="pr-link">Visit the website: www.mybiblioteque.com</a></p>
-              <p class="dark-text">Lead Consultant, Eloisa Corpuz, unveiled www.mybiblioteque.com in a nationwide eLaunch attended by its partners, suppliers and honored guests last May 17, 2026.</p>
-              <p class="dark-text">myBiblioteque is an English eTrainer, eLibrary and ePublisher housed in one platform. It offers personalized English training through its Reading Lab and has a curated selection of eBooks ready for download. The eTraining is perfect for up and coming Filipino professionals who aim to gain proficiency in corporate English as well as young foreign nationals determined to raise their English competence and join the global economy.</p>
-              <p class="dark-text">Inside the myBiblioteque platform is Power Tutorial, an online directory of academic tutors that offer educational assistance at a very affordable rate. Initially online, it will eventually transition to face-to-face tutorial sessions sometime in the next few years. Right now, it offers a wide spectrum of online educational assistance from elementary to college, most at a customizable curriculum to address the varied learning styles of all types of students.</p>
-              <p class="dark-text">myBiblioteque and the complementary brand housed within it, Power Tutorial, both aim to raise the standards in eTraining and academic tutorials. Together, it will develop job-ready professionals and savvy entrepreneurs that will contribute to positive change in the Philippine economy.</p>
-              
-              <h4 class="brand-subheading">Our New Brands</h4>
-              <div class="brand-logos-row">
+
+            <p class="hawthorne-center-link"><a href="#" class="hawthorne-light-link">Visit the Power Tutorial Website</a></p>
+
+            <div class="hawthorne-inner-white">
+              <h3>Hawthorne Consultancy launches the myBiblioteque eTraining Platform</h3>
+              <p class="hawthorne-center-link"><a href="#" class="hawthorne-pr-link">Visit the website: www.mybiblioteque.com</a></p>
+
+              <p>Lead Consultant, Eloisa Corpuz, unveiled www.mybiblioteque.com in a nationwide eLaunch attended by its partners, suppliers and honored guests last May 17, 2026.</p>
+
+              <p>myBiblioteque is an English eTrainer, eLibrary and ePublisher housed in one platform. It offers personalized English training through its Reading Lab and has a curated selection of eBooks ready for download. The eTraining is perfect for up and coming Filipino professionals who aim to gain proficiency in corporate English as well as young foreign nationals determined to raise their English competence and join the global economy.</p>
+
+              <p>Inside the myBiblioteque platform is Power Tutorial, an online directory of academic tutors that offer educational assistance at a very affordable rate. Initially online, it will eventually transition to face-to-face tutorial sessions sometime in the next few years. Right now, it offers a wide spectrum of online educational assistance from elementary to college, most at a customizable curriculum to address the varied learning styles of all types of students.</p>
+
+              <p>myBiblioteque and the complementary brand housed within it, Power Tutorial, both aim to raise the standards in eTraining and academic tutorials. Together, it will develop job-ready professionals and savvy entrepreneurs that will contribute to positive change in the Philippine economy.</p>
+
+              <h4 class="hawthorne-brands-heading">Our New Brands</h4>
+              <div class="hawthorne-brands-row">
                 <img src="images/mybiblioteque-logo-sq.png" alt="myBiblioteque Logo">
                 <img src="images/mod-logo-sq.png" alt="MOD Logo">
               </div>
@@ -90,11 +409,12 @@
         </div>
       </section>
     </div>
+
   </main>
 
   <!-- Footer Placeholder -->
   <div id="footer-placeholder"></div>
-  
+
   <!-- Loader Script -->
   <script src="include.js"></script>
 </body>
