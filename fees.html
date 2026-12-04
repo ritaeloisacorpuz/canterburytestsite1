@@ -3,13 +3,199 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Promos & Packages - Maid on Demand</title>
+  <title>Promos & Packages - CarboLoad</title>
   
   <!-- 1. Link external stylesheet inside <head> -->
   <link rel="stylesheet" href="styles.css">
   
-  <!-- Font Awesome for Social Media Icons & Perks -->
+  <!-- Font Awesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+    /* ==========================================
+       MODULAR PAGE LAYOUT & FONT SIZES ONLY
+       ========================================== */
+    
+    /* Global Layout & Typography Rules for Page Bones */
+    p {
+      text-align: justify;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      text-align: center;
+    }
+    img {
+      object-position: center;
+      object-fit: cover;
+    }
+
+    .promos-page {
+      width: 100%;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+    .hero-container h1 {
+      font-size: 3rem;
+      font-weight: 400;
+      margin-bottom: 15px;
+    }
+    .hero-subtext {
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 1.15rem; /* Lowest allowed size constraint */
+      line-height: 1.6;
+    }
+
+    /* Cards Grid & Content Sections */
+    .packages-grid-section, 
+    .our-promos-text-section, 
+    .promo-details-grid-section, 
+    .bottom-contact-section {
+      padding: 60px 8%;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .section-title {
+      font-size: 2.2rem;
+      margin-bottom: 40px;
+      font-weight: 400;
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+    }
+    .package-card {
+      text-align: center;
+    }
+    .card-img-wrapper img {
+      width: 100%;
+      height: 220px;
+      margin-bottom: 15px;
+      border-radius: 4px;
+      display: block;
+    }
+    .package-card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 8px;
+    }
+    .package-card p {
+      font-size: 1.15rem;
+      line-height: 1.5;
+    }
+
+    /* Text Section Layout */
+    .text-content p {
+      margin-bottom: 16px;
+      font-size: 1.15rem;
+      line-height: 1.6;
+    }
+
+    /* Details Grid Section Layout */
+    .details-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 35px;
+    }
+    .detail-item {
+      text-align: center;
+      padding: 20px;
+    }
+    .icon-box {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+    .detail-item h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+    .detail-item p {
+      font-size: 1.15rem;
+      line-height: 1.5;
+    }
+    .disclaimer {
+      font-size: 1.15rem !important;
+      margin-top: 6px;
+      opacity: 0.8;
+    }
+
+    /* Contact Form Section Layout */
+    .bottom-contact-section h2 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+    .contact-sub {
+      font-size: 1.15rem;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 30px;
+      font-size: 1.25rem;
+    }
+    .main-contact-form {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .form-columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 15px;
+    }
+    .form-group label {
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+      text-align: left;
+    }
+    .form-group input, 
+    .form-group textarea {
+      padding: 10px;
+      font-size: 1.15rem;
+      border-radius: 4px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    textarea.form-control {
+      height: 120px;
+      resize: vertical;
+    }
+    .form-actions {
+      text-align: center;
+      margin-top: 20px;
+    }
+    .btn-send {
+      padding: 12px 35px;
+      font-size: 1.15rem;
+      font-weight: 600;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    @media screen and (max-width: 768px) {
+      .form-columns {
+        grid-template-columns: 1fr;
+      }
+      .packages-grid-section, 
+      .our-promos-text-section, 
+      .promo-details-grid-section, 
+      .bottom-contact-section {
+        padding: 40px 5%;
+      }
+    }
+  </style>
 </head>
 <body>
   <!-- 2. Header Placeholder at the very top inside <body> -->
@@ -17,12 +203,13 @@
 
   <!-- MAIN CONTENT AREA -->
   <main class="promos-page">
+    
     <!-- Hero Section -->
-    <section class="hero-section">
+    <section class="hero-section dark-bg">
       <div class="hero-container">
-        <h1>Promos & Packages</h1>
+        <h1>Promos &amp; Packages</h1>
         <p class="hero-subtext">
-          We have something for everyone --- for the MODern mom caring for her family, the ambitious bachelor building his fortune, the senior citizen enjoying her retirement and the busy expat with goals to hit in the Philippines.
+          We have the right menu for the person you need to be --- be it for every day or only for today. Whether it is for an active day of trekking or your food sustenance for exams week, for your child's meal plan or your elder's complicated diet. We got you!
         </p>
       </div>
     </section>
@@ -30,62 +217,46 @@
     <!-- Promos Overview Cards Grid -->
     <section class="packages-grid-section">
       <div class="container">
-        <h2 class="section-title">Promos & Packages</h2>
+        <h2 class="section-title">Promos &amp; Packages</h2>
         <div class="cards-grid">
-          
           <div class="package-card">
             <div class="card-img-wrapper">
-              <img src="images/modern-mom.jpg" alt="MODern Mom Package">
+              <img src="images/college-girl-healthy-meal-plan.jpg" alt="MODern Mom Package">
             </div>
-            <h3>MODern Mom Package</h3>
-            <p>Focus on what's important and let us do the menial work</p>
+            <h3>College Meal Plan Subscription</h3>
+            <p>Your baby's all grown up. She is away for college and far from the family kitchen. There's no need to be worried about her diet. Don't fret, because you can still make sure she gets the nutrition she needs by subscribing to our College meal plan. Inform us about her nutrient needs, her schedule and meal preferences and we will take care of everything.</p>
           </div>
-
           <div class="package-card">
             <div class="card-img-wrapper">
-              <img src="images/bachelor-bonus.jpg" alt="Bachelor Bonus">
+              <img src="images/baby-eating-healthy-food.jpg" alt="Healthy-baby-food">
             </div>
-            <h3>Bachelor Bonus</h3>
-            <p>Make more time for your career by delegating your chores to us</p>
+            <h3>Children's Brain Food Meal Subscription</h3>
+            <p>We develop and provide Home-made Baby Food & Toddler's snacks, fully customizable and prepacked, you never have to worry about your child's nutritional needs. You can be as busy as you want to be with work, with your charity or your hobbies and still make sure your little one will get all the nutrient he needs. Be supermom, we can be your sidekick.</p>
           </div>
-
           <div class="package-card">
             <div class="card-img-wrapper">
-              <img src="images/senior-special.jpg" alt="Senior Special">
+              <img src="images/senior-healthy-meal.jpeg" alt="Pescriptive-meal">
             </div>
-            <h3>Senior Special</h3>
-            <p>Enjoy your golden years, let us do the hard work from now on</p>
+            <h3>Senior Meal Plan Subscription</h3>
+            <p>Low sodium, low sugar. No red meat ? Ground to bits? Preparing our elders' meals to comply with their dietary requirements while still tasting delicious can be complicated and if you are busy, you just won't be able to cope with it. Subscribe to our meal plan and we will make sure you get what they need, when they want it and tasting exactly how they prefer it.</p>
           </div>
-
           <div class="package-card">
             <div class="card-img-wrapper">
-              <img src="images/expat-premium.jpg" alt="Expat Premium">
+              <img src="images/doctor-prescribes-healthy-meal.jpg" alt="Senior Meal Plan">
             </div>
-            <h3>Expat Premium</h3>
-            <p>Enjoy your time in the Philippines and let us do your housework</p>
+            <h3>Prescriptives Food Line Subscription</h3>
+            <p>If you don't want to eat medicine as food, you have to start eating food like it is your medicine. Is your family predisposed to diabetes? Cancer? High blood? Don't wait until you're sick, start eating the right food that will prevent it. We can prepare your meals that will achieve your health goals. If you want to lose weight, have clear skin or detox, We can make it happen.</p>
           </div>
-
-          <div class="package-card">
-            <div class="card-img-wrapper">
-              <img src="images/gift-of-love.jpg" alt="Gift of Love">
-            </div>
-            <h3>Gift of Love</h3>
-            <p>Special GCs for a special someone. Give the gift of time and rest.</p>
-          </div>
-
         </div>
       </div>
     </section>
 
     <!-- Detailed Copywriting Section -->
-    <section class="our-promos-text-section">
+    <section class="our-promos-text-section dark-bg">
       <div class="container text-content">
         <h2>Our Promos</h2>
-        <p>We offer instant rewards, freebies for accumulated points, exclusive discounts and special privileges for availing of our cleaning services.</p>
-        <p>We extend these promos to you so that you will keep availing of our cleaning services that will give you more free time, allow you to have more rest and save your energy for things that truly matter to you.</p>
-        <p>You may see below the roster of promos and packages we have for you. Stay tuned for new promos in the future as we keep on adding more value to our services.</p>
-        <p>We have something for everyone --- for the MODern mom caring for her family, the ambitious bachelor building his fortune, the senior citizen enjoying her retirement and the busy expat with goals to hit in the Philippines.</p>
-        <p>We even have special staff services for special celebrations and occasions that require hired help on short notice. Let us remove stress from your tresses, call and book us for our cleaning services.</p>
+        <p>We offer instant rewards, freebies for accumulated points, exclusive discounts and special privileges for availing of our meal subscriptions.</p>
+        <p>We extend these promos to you so that you will keep availing of our meal plans that will give you more free time, allow you to have more rest and save your energy for things that truly matter to you.</p>
       </div>
     </section>
 
@@ -93,102 +264,65 @@
     <section class="promo-details-grid-section">
       <div class="container">
         <div class="details-grid">
-          
           <div class="detail-item">
-            <div class="icon-box">
-              <i class="fa-solid fa-broom"></i>
-            </div>
-            <h3>MODern Mom Package</h3>
-            <p>Get 50% off on your 10th cleaning service or get a free cleaning service on the 20th cleaning service.</p>
+            <div class="icon-box"><i class="fa-percent"></i></div>
+            <h3>Meal Subscription Discount</h3>
+            <p>Get 5% off on your 10th meal or get a free popcorn on the 20th cleaning service.</p>
             <p class="disclaimer">Discounts and freebies applicable to the same cost-item only.</p>
           </div>
-
           <div class="detail-item">
-            <div class="icon-box">
-              <i class="fa-solid fa-car"></i>
-            </div>
-            <h3>Bachelor Bonus</h3>
-            <p>Get a free carwash after the 12th cleaning service with a minimum of Php 1,000 cleaning fee per appt.</p>
-            <p class="disclaimer">Freebie excludes trucks, vans and buses.</p>
+            <div class="icon-box"><i class="fa-solid fa-glass-water"></i></div>
+            <h3>Beverage Bonus</h3>
+            <p>Get a free artisan iced tea after the 12th meal with a minimum of Php 1,000 meal bill per freebie.</p>
+            <p class="disclaimer">Freebie can vary, depending on availability.</p>
           </div>
-
           <div class="detail-item">
-            <div class="icon-box">
-              <i class="fa-solid fa-pills"></i>
-            </div>
-            <h3>Senior Special</h3>
-            <p>Free one (1) dozen of Biogesic tablets for every cleaning service with minimum cleaning fee of Php 1,000.</p>
-            <p class="disclaimer">Freebie is instant reward given on the same cleaning appointment.</p>
+            <div class="icon-box"><i class="fa-solid fa-bowl-food"></i></div>
+            <h3>Senior Soup Special</h3>
+            <p>Free one (1) soup for every meal subscription with minimum billing of Php 1,000.</p>
+            <p class="disclaimer">Freebie is instant reward given at the end of the meal subscription.</p>
           </div>
-
-          <div class="detail-item">
-            <div class="icon-box">
-              <i class="fa-solid fa-wine-bottle"></i>
-            </div>
-            <h3>Expat Premium</h3>
-            <p>Free one (1) bottle of vodka or wine on the 15th cleaning appointment with a minimum cleaning fee of Php 1,500 per booking.</p>
-            <p class="disclaimer">Variable brand depending on points.</p>
-          </div>
-
-          <div class="detail-item">
-            <div class="icon-box">
-              <i class="fa-solid fa-heart"></i>
-            </div>
-            <h3>Gift of Love</h3>
-            <p>Get 10% off if you buy pre-paid cleaning service gift certificates for at least six (6) cleaning appointments. Get 20% off if you buy pre-paid gift certificates for at least twelve (12) cleaning appointments.</p>
-          </div>
-
-          <div class="detail-item">
-            <div class="icon-box">
-              <i class="fa-solid fa-layer-group"></i>
-            </div>
-            <h3>Special Staff Services Points</h3>
-            <p>Party or Kitchen Staff availments will receive rewards points exchangeable for a variety of benefits.</p>
-            <p class="disclaimer">Depends on scope of services rendered and subject to approval on a case-to-case basis.</p>
-          </div>
-
         </div>
       </div>
     </section>
 
-    <!-- Main Contact Us Form Section -->
-    <section class="bottom-contact-section">
+    <!-- Contact Form Section -->
+    <section class="bottom-contact-section dark-bg">
       <div class="container">
-        <h2>Contact Us</h2>
-        <p class="contact-sub">Like our promos & packages? Get in touch to learn more.</p>
+        <h2>Inquire About Our Meal Subscriptions</h2>
+        <p class="contact-sub">Have questions about our packages and meal subscriptions? Send us a message below.</p>
         
         <div class="social-icons">
           <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#"><i class="fa-brands fa-twitter"></i></a>
-          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
           <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-viber"></i></a>
         </div>
 
-        <form action="https://contactformhandler.rita-eloisa-corpuz.workers.dev" method="POST" class="main-contact-form">
+        <form id="packageInquiryForm" action="https://forms.thebluepagesmanila.com" method="POST" class="main-contact-form">
+          <!-- Hidden Cloudflare Payload Headers -->
+          <input type="hidden" name="_subject" value="Package & Promo Inquiry Submission">
+          <input type="hidden" name="_to" value="rita.eloisa.corpuz@student.ateneo.edu">
+
           <div class="form-columns">
-            <div class="left-col">
-              <div class="form-group">
-                <label for="firstName">First Name</label>
-                <input type="text" id="firstName" name="firstName">
-              </div>
-              <div class="form-group">
-                <label for="lastName">Last Name</label>
-                <input type="text" id="lastName" name="lastName">
-              </div>
-              <div class="form-group">
-                <label for="email">Email *</label>
-                <input type="email" id="email" name="email" required>
-              </div>
+            <div class="form-group">
+              <label for="full_name">Full Name *</label>
+              <input type="text" id="full_name" name="full_name" class="form-control" required>
             </div>
-            <div class="right-col">
-              <div class="form-group">
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="7"></textarea>
-              </div>
+            <div class="form-group">
+              <label for="contact_email">Email Address *</label>
+              <input type="email" id="contact_email" name="email" class="form-control" required>
             </div>
           </div>
+          <div class="form-group">
+            <label for="promo_interest">Promo or Package Interested In</label>
+            <input type="text" id="promo_interest" name="promo_interest" class="form-control" placeholder="e.g. College Meal Plan Subscription">
+          </div>
+          <div class="form-group">
+            <label for="inquiry_message">Message</label>
+            <textarea id="inquiry_message" name="message" class="form-control"></textarea>
+          </div>
           <div class="form-actions">
-            <button type="submit" class="btn-send">Send</button>
+            <button type="submit" class="btn-send">Send Inquiry</button>
           </div>
         </form>
       </div>
@@ -200,5 +334,43 @@
 
   <!-- 4. Loader script directly underneath footer placeholder -->
   <script src="include.js"></script>
+
+  <!-- CLOUDFLARE INQUIRY FORM SUBMISSION SCRIPT -->
+  <script>
+    document.getElementById('packageInquiryForm').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const submitBtn = this.querySelector('button[type="submit"]');
+      const originalBtnText = submitBtn.innerText;
+      submitBtn.innerText = "Sending Inquiry...";
+      submitBtn.disabled = true;
+
+      try {
+        const formData = new FormData(this);
+        const payload = {};
+        for (let [key, value] of formData.entries()) {
+          payload[key] = value;
+        }
+
+        const response = await fetch(this.action, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+
+        const result = await response.json();
+        if (result.success) {
+          alert('Inquiry sent successfully!');
+          this.reset();
+        } else {
+          alert('Error: ' + (result.error || 'Submission failed.'));
+        }
+      } catch (err) {
+        alert('Inquiry submission failed. Please try again.');
+      } finally {
+        submitBtn.innerText = originalBtnText;
+        submitBtn.disabled = false;
+      }
+    });
+  </script>
 </body>
 </html>
