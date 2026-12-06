@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>eTraining - myBiblioteque</title>
-  
+
   <!-- 1. Link the external stylesheet (style.css) inside the <head> section -->
   <link rel="stylesheet" href="style.css">
-  
+
   <style>
     .etraining-container {
       max-width: 1100px;
@@ -19,10 +19,9 @@
     /* SECTION 1: ANATOMY OF LEARNING A LANGUAGE (TOP) */
     .anatomy-section {
       text-align: center;
-      margin-bottom: 80px;
+      margin-bottom: 60px;
       padding-top: 20px;
     }
-
     .anatomy-title {
       font-size: 2.2rem;
       font-weight: 300;
@@ -30,7 +29,6 @@
       letter-spacing: 1px;
       margin-bottom: 50px;
     }
-
     .anatomy-diagram-wrapper {
       display: flex;
       justify-content: center;
@@ -39,14 +37,12 @@
       max-width: 800px;
       margin: 0 auto;
     }
-
     .anatomy-labels {
       display: flex;
       flex-direction: column;
       gap: 25px;
       text-align: right;
     }
-
     .anatomy-label-item {
       font-size: 0.82rem;
       color: #666666;
@@ -56,25 +52,21 @@
       flex-direction: column;
       justify-content: center;
     }
-
     .anatomy-dots {
       display: flex;
       gap: 6px;
       justify-content: flex-end;
       margin-top: 4px;
     }
-
     .anatomy-dot {
       width: 8px;
       height: 8px;
       border-radius: 50%;
     }
-
     .anatomy-image-container {
       max-width: 450px;
       width: 100%;
     }
-
     .anatomy-image-container img {
       width: 100%;
       height: auto;
@@ -82,131 +74,146 @@
       border-radius: 4px;
     }
 
-    /* SECTION 2: SEE THE WORLD LIKE A LOCAL (MIDDLE) */
-    .local-grid-section {
-      text-align: center;
-      margin-bottom: 90px;
-    }
-
-    .local-title {
-      font-size: 2.2rem;
-      font-weight: 300;
-      font-family: Georgia, serif;
-      color: #111111;
-      margin-bottom: 10px;
-    }
-
-    .local-subtitle {
-      font-size: 0.85rem;
-      color: #777777;
-      margin-bottom: 50px;
-    }
-
-    .local-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 30px;
-    }
-
-    .local-card {
-      text-align: left;
-    }
-
-    .local-card-img {
+    /* SECTION 2: THE LATEST @ HAWTHORNE (BOTTOM) */
+    .hawthorne-news-wrapper {
       width: 100%;
-      height: 220px;
-      background-color: #f2f2f2;
-      border-radius: 4px;
-      overflow: hidden;
-      margin-bottom: 15px;
+      padding: 20px 0 60px;
     }
-
-    .local-card-img img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .local-card-title {
-      font-size: 0.95rem;
-      font-weight: 600;
-      color: #111111;
-      margin-bottom: 2px;
-    }
-
-    .local-card-guides {
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: #222222;
-      margin-bottom: 8px;
-    }
-
-    .local-card-desc {
-      font-size: 0.8rem;
-      color: #666666;
-      line-height: 1.5;
-    }
-
-    /* SECTION 3: 6-STEP PROCESS GRID (BOTTOM) */
-    .steps-section {
-      text-align: center;
-      padding: 40px 0 60px 0;
-    }
-
-    .steps-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 40px 30px;
-      max-width: 1000px;
+    .hawthorne-news-section {
+      max-width: 980px;
       margin: 0 auto;
     }
-
-    .step-item {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
+    .hawthorne-news-title {
+      font-size: 2.0rem;
+      text-align: center;
+      line-height: 1.35;
+      margin-bottom: 28px;
+    }
+    .hawthorne-two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: stretch;
+      width: 100%;
+    }
+    .hawthorne-col-light {
+      padding: 34px 32px;
+    }
+    .hawthorne-col-dark {
+      padding: 34px 32px 38px;
+    }
+    .hawthorne-col-light h3,
+    .hawthorne-col-dark h3 {
+      font-size: 1.25rem;
+      text-align: center;
+      line-height: 1.35;
+      max-width: 340px;
+      margin: 0 auto 18px;
+    }
+    .hawthorne-col-light p,
+    .hawthorne-col-dark p,
+    .hawthorne-inner-white p {
+      font-size: 1.10rem;
+      text-align: justify;
+      line-height: 1.65;
+      margin-bottom: 16px;
+    }
+    .hawthorne-center-link {
+      text-align: center !important;
+      font-size: 1.10rem !important;
+      margin: 14px 0 18px !important;
+    }
+    .hawthorne-pr-link,
+    .hawthorne-light-link {
+      font-size: 1.10rem;
+      text-decoration: underline;
+      word-break: break-word;
+    }
+    .hawthorne-media-box {
+      margin: 16px 0 14px;
       text-align: center;
     }
-
-    .step-icon-box {
-      width: 60px;
-      height: 60px;
-      border: 1.5px solid #2c9384;
-      border-radius: 12px;
+    .hawthorne-media-box img {
+      display: block;
+      object-position: center;
+      width: 100%;
+      max-width: 360px;
+      height: auto;
+      max-height: 260px;
+      object-fit: cover;
+      margin: 0 auto;
+    }
+    .hawthorne-caption {
+      display: block;
+      text-align: center;
+      font-size: 1.10rem;
+      margin-top: 6px;
+    }
+    .hawthorne-video-box {
+      position: relative;
+      margin: 18px 0 18px;
+      overflow: hidden;
+      width: 100%;
+    }
+    .hawthorne-video-box img {
+      display: block;
+      object-position: center;
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+    .hawthorne-play-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 18px;
-      color: #2c9384;
-      font-size: 1.5rem;
+      font-size: 1.25rem;
+      padding-left: 3px;
     }
-
-    .step-label {
-      font-size: 0.8rem;
-      letter-spacing: 1.5px;
-      color: #555555;
-      text-transform: uppercase;
-      font-weight: 500;
-      margin-bottom: 10px;
+    .hawthorne-inner-white {
+      padding: 28px 24px 26px;
+      margin-top: 26px;
     }
-
-    .step-text-desc {
-      font-size: 0.82rem;
-      color: #666666;
-      line-height: 1.6;
-      max-width: 280px;
+    .hawthorne-inner-white h3 {
+      font-size: 1.25rem;
+      text-align: center;
+      line-height: 1.35;
+      max-width: 320px;
+      margin: 0 auto 10px;
+    }
+    .hawthorne-brands-heading {
+      font-size: 1.15rem;
+      text-align: center;
+      line-height: 1.35;
+      margin: 22px 0 12px;
+    }
+    .hawthorne-brands-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .hawthorne-brands-row img {
+      display: block;
+      object-position: center;
+      width: 104px;
+      height: 104px;
+      object-fit: contain;
+      padding: 6px;
     }
 
     /* RESPONSIVE DESIGN (TABLET & MOBILE) */
     @media (max-width: 850px) {
-      .local-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .steps-grid {
-        grid-template-columns: repeat(2, 1fr);
+      .hawthorne-two-col {
+        grid-template-columns: 1fr;
       }
     }
-
     @media (max-width: 600px) {
       .anatomy-diagram-wrapper {
         flex-direction: column;
@@ -218,29 +225,21 @@
       .anatomy-dots {
         justify-content: center;
       }
-      .local-grid {
-        grid-template-columns: 1fr;
-      }
-      .steps-grid {
-        grid-template-columns: 1fr;
-      }
     }
   </style>
 </head>
 <body>
-
   <!-- 2. Header placeholder at the very top inside <body> -->
   <div id="header-placeholder"></div>
 
   <!-- MAIN ETRAINING CONTENT CONTAINER -->
   <main class="etraining-container">
-
     <!-- ==========================================
          SECTION 1: ANATOMY OF LEARNING A LANGUAGE
          ========================================== -->
     <section class="anatomy-section">
       <h1 class="anatomy-title">Anatomy of Learning a Language</h1>
-      
+
       <div class="anatomy-diagram-wrapper">
         <div class="anatomy-labels">
           <div class="anatomy-label-item">Sentence Construction</div>
@@ -258,7 +257,6 @@
             </div>
           </div>
         </div>
-
         <div class="anatomy-image-container">
           <img src="images/anatomy-books.jpg" alt="Anatomy of Learning a Language Books Diagram">
         </div>
@@ -266,124 +264,55 @@
     </section>
 
     <!-- ==========================================
-         SECTION 2: SEE THE WORLD LIKE A LOCAL
+         SECTION 2: THE LATEST @ HAWTHORNE
          ========================================== -->
-    <section class="local-grid-section">
-      <h2 class="local-title">See the world like a local</h2>
-      <p class="local-subtitle">Lorem ipsum dolor sit amet consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
-
-      <div class="local-grid">
-        <!-- Item 1 -->
-        <div class="local-card">
-          <div class="local-card-img">
-            <img src="images/guide-greece.jpg" alt="Crete, Greece">
+    <div class="hawthorne-news-wrapper">
+      <section class="hawthorne-news-section">
+        <h2 class="hawthorne-news-title">The Latest @ Hawthorne</h2>
+        <div class="hawthorne-two-col">
+          <!-- Left Column: MOD Platform Release -->
+          <div class="hawthorne-col-light">
+            <h3>Exemplary signs up as Client-Partner in Hawthorne Consultancy's MOD platform</h3>
+            <div class="hawthorne-media-box">
+              <img src="images/mod-signing.jpg" alt="MOD Contract Signing">
+              <span class="hawthorne-caption">MOD Contract Signing</span>
+            </div>
+            <p class="hawthorne-center-link"><a href="#" class="hawthorne-pr-link">View the PR Release-IMAGE</a></p>
+            <p>Arleen Ayala engaged Hawthorne Consultancy to aggregate, brand and promote her company's cleaning services under the MOD platform last April 23, 2026. Hawthorne Consultancy's Lead Consultant, Eloisa Corpuz, has since developed the Maid-on-Demand brand of cleaning service with its main platform housed in the <a href="https://www.modworkforce.com" target="_blank" rel="noopener noreferrer">www.modworkforce.com</a> website. Arleen's Exemplary Cleaning Services will pilot this program and be the pioneer service provider in this platform, making every home clean and cozy for the modern Filipino family.</p>
+            <p>The service is the first of its kind in the Philippines which offers trustworthy and professionalized cleaning services that guarantee high-quality and efficient service with just one click or call. This cleaning service's inception was brought on by the rising salary of a stay-in maid and the peripheral costs of keeping one, like the maid's consumption of food and electricity as well as the provision of other mandated government contributions. It also addresses the varying concerns on safety when you let in a stranger into the house. With Maid-on-Demand, these cost and security concerns are addressed while still allowing the modern Filipino family to pursue their individual career, school and personal goals unimpeded by the mundane tasks of housekeeping. Maid-on-Demand allows the modern Filipino family to reserve their time, energy and focus on achieving their goals and enjoying their lives without incurring too much expense or having to let in a stranger into their home.</p>
+            <p>Maid-on-Demand is the answer to optimal living in the MODern world. Contact us today or visit the platform at <a href="https://www.modworkforce.com" target="_blank" rel="noopener noreferrer">www.modworkforce.com</a> to start living your life to the fullest.</p>
+            <p class="hawthorne-center-link"><a href="#" class="hawthorne-pr-link">View the PR Release-LINK</a></p>
+            <div class="hawthorne-media-box">
+              <img src="images/cleaner-portrait.jpg" alt="MOD Cleaner">
+            </div>
           </div>
-          <h3 class="local-card-title">Crete, Greece</h3>
-          <p class="local-card-guides">3 Local guides</p>
-          <p class="local-card-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
-        </div>
 
-        <!-- Item 2 -->
-        <div class="local-card">
-          <div class="local-card-img">
-            <img src="images/guide-spain.jpg" alt="Barcelona, Spain">
+          <!-- Right Column: Power Tutorial & myBiblioteque -->
+          <div class="hawthorne-col-dark">
+            <h3>Power Tutorial, Hawthorne's First Brand, join hands with Alliance Academie</h3>
+            <div class="hawthorne-video-box">
+              <img src="images/power-tutorial-video.jpg" alt="Power Tutorial Video Preview">
+              <div class="hawthorne-play-btn">&#9658;</div>
+            </div>
+            <p>Power Tutorial, an online directory of academic tutors, can be found online offering a wide range of customized curriculum. From Reading programs for toddlers to College thesis assistance, Power Tutorial aims to bring academic experts within convenient reach of busy Filipino parents. It now partnered with Alliance Academie, an association of tutors that aims to professionalize the field of educational assistance.</p>
+            <p class="hawthorne-center-link"><a href="#" class="hawthorne-light-link">Visit the Power Tutorial Website</a></p>
+            <div class="hawthorne-inner-white">
+              <h3>Hawthorne Consultancy launches the myBiblioteque eTraining Platform</h3>
+              <p class="hawthorne-center-link"><a href="#" class="hawthorne-pr-link">Visit the website: www.mybiblioteque.com</a></p>
+              <p>Lead Consultant, Eloisa Corpuz, unveiled www.mybiblioteque.com in a nationwide eLaunch attended by its partners, suppliers and honored guests last May 17, 2026.</p>
+              <p>myBiblioteque is an English eTrainer, eLibrary and ePublisher housed in one platform. It offers personalized English training through its Reading Lab and has a curated selection of eBooks ready for download. The eTraining is perfect for up and coming Filipino professionals who aim to gain proficiency in corporate English as well as young foreign nationals determined to raise their English competence and join the global economy.</p>
+              <p>Inside the myBiblioteque platform is Power Tutorial, an online directory of academic tutors that offer educational assistance at a very affordable rate. Initially online, it will eventually transition to face-to-face tutorial sessions sometime in the next few years. Right now, it offers a wide spectrum of online educational assistance from elementary to college, most at a customizable curriculum to address the varied learning styles of all types of students.</p>
+              <p>myBiblioteque and the complementary brand housed within it, Power Tutorial, both aim to raise the standards in eTraining and academic tutorials. Together, it will develop job-ready professionals and savvy entrepreneurs that will contribute to positive change in the Philippine economy.</p>
+              <h4 class="hawthorne-brands-heading">Our New Brands</h4>
+              <div class="hawthorne-brands-row">
+                <img src="images/mybiblioteque-logo-sq.png" alt="myBiblioteque Logo">
+                <img src="images/mod-logo-sq.png" alt="MOD Logo">
+              </div>
+            </div>
           </div>
-          <h3 class="local-card-title">Barcelona, Spain</h3>
-          <p class="local-card-guides">54 Local guides</p>
-          <p class="local-card-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
         </div>
-
-        <!-- Item 3 -->
-        <div class="local-card">
-          <div class="local-card-img">
-            <img src="images/guide-peru.jpg" alt="Machu Picchu, Peru">
-          </div>
-          <h3 class="local-card-title">Machu Picchu, Peru</h3>
-          <p class="local-card-guides">34 Local Guides</p>
-          <p class="local-card-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
-        </div>
-
-        <!-- Item 4 -->
-        <div class="local-card">
-          <div class="local-card-img">
-            <img src="images/guide-qatar.jpg" alt="Doha, Qatar">
-          </div>
-          <h3 class="local-card-title">Doha, Qatar</h3>
-          <p class="local-card-guides">1 Local guide</p>
-          <p class="local-card-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
-        </div>
-
-        <!-- Item 5 -->
-        <div class="local-card">
-          <div class="local-card-img">
-            <img src="images/guide-rhodes.jpg" alt="Rhodes, Greece">
-          </div>
-          <h3 class="local-card-title">Rhodes, Greece</h3>
-          <p class="local-card-guides">6 Local guides</p>
-          <p class="local-card-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
-        </div>
-
-        <!-- Item 6 -->
-        <div class="local-card">
-          <div class="local-card-img">
-            <img src="images/guide-usa.jpg" alt="New York, USA">
-          </div>
-          <h3 class="local-card-title">New York, USA</h3>
-          <p class="local-card-guides">132 Local guides</p>
-          <p class="local-card-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================
-         SECTION 3: 6-STEP PROCESS GRID
-         ========================================== -->
-    <section class="steps-section">
-      <div class="steps-grid">
-        <!-- Step 1 -->
-        <div class="step-item">
-          <div class="step-icon-box">&#9993;</div>
-          <div class="step-label">STEP #1</div>
-          <p class="step-text-desc">Send us a message with the following information: name, age, gender, education</p>
-        </div>
-
-        <!-- Step 2 -->
-        <div class="step-item">
-          <div class="step-icon-box">@</div>
-          <div class="step-label">STEP #2</div>
-          <p class="step-text-desc">Wait for the acknowledgement e-mail and instructions to proceed.</p>
-        </div>
-
-        <!-- Step 3 -->
-        <div class="step-item">
-          <div class="step-icon-box">&#129689;</div>
-          <div class="step-label">STEP #3</div>
-          <p class="step-text-desc">Make the 50% downpayment and send a screenshot to admin@hawthorneconsultancymanila.com</p>
-        </div>
-
-        <!-- Step 4 -->
-        <div class="step-item">
-          <div class="step-icon-box">&#9881;</div>
-          <div class="step-label">STEP #4</div>
-          <p class="step-text-desc">You will be asked to attend an assessment meeting &amp; sign-up in this website as a Member.</p>
-        </div>
-
-        <!-- Step 5 -->
-        <div class="step-item">
-          <div class="step-icon-box">&#128230;</div>
-          <div class="step-label">STEP #5</div>
-          <p class="step-text-desc">Your English language skills will be evaluated and rated to prepare the right curriculum.</p>
-        </div>
-
-        <!-- Step 6 -->
-        <div class="step-item">
-          <div class="step-icon-box">&#9997;</div>
-          <div class="step-label">STEP #6</div>
-          <p class="step-text-desc">Weekly discussion and homework-taking until covered program is finished.</p>
-        </div>
-      </div>
-    </section>
-
+      </section>
+    </div>
   </main>
 
   <!-- 3. Footer placeholder at the very bottom right before </body> -->
@@ -391,6 +320,5 @@
 
   <!-- 4. Loader script directly underneath the footer placeholder -->
   <script src="include.js"></script>
-
 </body>
 </html>
