@@ -308,3 +308,20 @@ body:not([data-modular-page="home"]) [data-modular-component="footer"] {
 .faq-contact-bar .faq-contact-value {
   color: var(--theme-surface-white, #ffffff) !important;
 }
+.hawthorne-col-dark {
+  color: #ffffff;
+}
+
+.hawthorne-col-dark a {
+  color: #ffffff;
+}
+
+.hawthorne-col-light,
+.hawthorne-inner-white {
+  color: #111111;
+}
+
+.hawthorne-col-light a,
+.hawthorne-inner-white a {
+  color: #111111;
+}
