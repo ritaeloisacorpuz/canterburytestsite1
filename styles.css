@@ -317,17 +317,3 @@ body:not([data-modular-page="home"]) [data-modular-component="footer"] {
 .hawthorne-col-dark a {
   color: inherit;
 }
-
-.hawthorne-col-light,
-.hawthorne-inner-white {
-  color: #111111;
-}
-
-.hawthorne-col-light h3,
-.hawthorne-col-light p,
-.hawthorne-col-light a,
-.hawthorne-inner-white h3,
-.hawthorne-inner-white p,
-.hawthorne-inner-white a {
-  color: inherit;
-}
