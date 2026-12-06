@@ -309,11 +309,11 @@ body:not([data-modular-page="home"]) [data-modular-component="footer"] {
   color: var(--theme-surface-white, #ffffff) !important;
 }
 .hawthorne-col-dark {
-  color: #ffffff;
+  color: #ffffff !important;
 }
 
 .hawthorne-col-dark h3,
 .hawthorne-col-dark p,
 .hawthorne-col-dark a {
-  color: inherit;
+  color: #ffffff !important;
 }
