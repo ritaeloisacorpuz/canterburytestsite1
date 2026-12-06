@@ -312,8 +312,10 @@ body:not([data-modular-page="home"]) [data-modular-component="footer"] {
   color: #ffffff;
 }
 
+.hawthorne-col-dark h3,
+.hawthorne-col-dark p,
 .hawthorne-col-dark a {
-  color: #ffffff;
+  color: inherit;
 }
 
 .hawthorne-col-light,
@@ -321,7 +323,11 @@ body:not([data-modular-page="home"]) [data-modular-component="footer"] {
   color: #111111;
 }
 
+.hawthorne-col-light h3,
+.hawthorne-col-light p,
 .hawthorne-col-light a,
+.hawthorne-inner-white h3,
+.hawthorne-inner-white p,
 .hawthorne-inner-white a {
-  color: #111111;
+  color: inherit;
 }
