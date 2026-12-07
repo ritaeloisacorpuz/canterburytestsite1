@@ -385,3 +385,6 @@ body:not([data-modular-page="home"]) .hawthorne-col-light a {
 body:not([data-modular-page="home"]) .main-contact-form label {
   color: var(--theme-text-dark, #1a1a1a) !important;
 }
+body:not([data-modular-page="home"]) .dark-bg {
+  background-color: var(--theme-dark-blue, #343F64) !important;
+}
