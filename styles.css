@@ -375,3 +375,12 @@ body:not([data-modular-page="home"]) .hawthorne-col-light li,
 body:not([data-modular-page="home"]) .hawthorne-col-light a {
   color: var(--theme-text-dark, #1a1a1a) !important;
 }
+/* Keep .container transparent inside .dark-bg on non-home pages so dark backgrounds show */
+body:not([data-modular-page="home"]) .dark-bg .container {
+  background-color: transparent !important;
+}
+
+/* Keep form labels dark inside light form areas */
+body:not([data-modular-page="home"]) .main-contact-form label {
+  color: var(--theme-text-dark, #1a1a1a) !important;
+}
