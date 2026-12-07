@@ -317,7 +317,7 @@ body:not([data-modular-page="home"]) [data-modular-component="footer"] {
 .hawthorne-col-dark a {
   color: #ffffff !important;
 }
-/* White text on dark backgrounds */
+/* White text on dark-background containers */
 body:not([data-modular-page="home"]) .dark-bg,
 body:not([data-modular-page="home"]) .dark-bg h1,
 body:not([data-modular-page="home"]) .dark-bg h2,
@@ -337,11 +337,12 @@ body:not([data-modular-page="home"]) .hawthorne-col-dark p,
 body:not([data-modular-page="home"]) .hawthorne-col-dark div,
 body:not([data-modular-page="home"]) .hawthorne-col-dark span,
 body:not([data-modular-page="home"]) .hawthorne-col-dark li,
-body:not([data-modular-page="home"]) .hawthorne-col-dark a {
+body:not([data-modular-page="home"]) .hawthorne-col-dark a,
+body:not([data-modular-page="home"]) .hawthorne-news-title {
   color: var(--theme-surface-white, #ffffff) !important;
 }
 
-/* Dark text on light backgrounds */
+/* Dark text on light-background containers */
 body:not([data-modular-page="home"]) .light-bg,
 body:not([data-modular-page="home"]) .light-bg h1,
 body:not([data-modular-page="home"]) .light-bg h2,
@@ -371,69 +372,6 @@ body:not([data-modular-page="home"]) .hawthorne-col-light p,
 body:not([data-modular-page="home"]) .hawthorne-col-light div,
 body:not([data-modular-page="home"]) .hawthorne-col-light span,
 body:not([data-modular-page="home"]) .hawthorne-col-light li,
-body:not([data-modular-page="home"]) .hawthorne-col-light a,
-body:not([data-modular-page="home"]) .anatomy-section,
-body:not([data-modular-page="home"]) .anatomy-section h1,
-body:not([data-modular-page="home"]) .anatomy-section .anatomy-label-item {
-  color: var(--theme-text-dark, #1a1a1a) !important;
-}
-/* White text on dark backgrounds */
-.dark-bg,
-.dark-bg h1,
-.dark-bg h2,
-.dark-bg h3,
-.dark-bg h4,
-.dark-bg p,
-.dark-bg div,
-.dark-bg span,
-.dark-bg li,
-.dark-bg a,
-.hawthorne-col-dark,
-.hawthorne-col-dark h1,
-.hawthorne-col-dark h2,
-.hawthorne-col-dark h3,
-.hawthorne-col-dark h4,
-.hawthorne-col-dark p,
-.hawthorne-col-dark div,
-.hawthorne-col-dark span,
-.hawthorne-col-dark li,
-.hawthorne-col-dark a {
-  color: var(--theme-surface-white, #ffffff) !important;
-}
-
-/* Dark text on light backgrounds */
-.light-bg,
-.light-bg h1,
-.light-bg h2,
-.light-bg h3,
-.light-bg h4,
-.light-bg p,
-.light-bg div,
-.light-bg span,
-.light-bg li,
-.light-bg a,
-.hawthorne-inner-white,
-.hawthorne-inner-white h1,
-.hawthorne-inner-white h2,
-.hawthorne-inner-white h3,
-.hawthorne-inner-white h4,
-.hawthorne-inner-white p,
-.hawthorne-inner-white div,
-.hawthorne-inner-white span,
-.hawthorne-inner-white li,
-.hawthorne-inner-white a,
-.hawthorne-col-light,
-.hawthorne-col-light h1,
-.hawthorne-col-light h2,
-.hawthorne-col-light h3,
-.hawthorne-col-light h4,
-.hawthorne-col-light p,
-.hawthorne-col-light div,
-.hawthorne-col-light span,
-.hawthorne-col-light li,
-.hawthorne-col-light a,
-.anatomy-section,
-.anatomy-section h1,
-.anatomy-section .anatomy-label-item {
+body:not([data-modular-page="home"]) .hawthorne-col-light a {
   color: var(--theme-text-dark, #1a1a1a) !important;
 }
