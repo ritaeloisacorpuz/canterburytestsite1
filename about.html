@@ -125,21 +125,23 @@
         }
 
         /* Section 2: Business Tools Horizontal Grid */
-        .tools-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 1.5rem;
-            margin-top: 2.5rem;
-        }
-
-        .tool-card {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            box-sizing: border-box;
-        }
-
+       .tools-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: auto auto auto auto 1fr auto;
+  column-gap: 1.5rem;
+  row-gap: 0;
+  align-items: start;
+  margin-top: 2.5rem;
+}
+.tool-card {
+  display: grid;
+  grid-row: span 6;
+  grid-template-rows: subgrid;
+  justify-items: center;
+  text-align: center;
+  box-sizing: border-box;
+}
         .tool-avatar-wrapper {
             width: 130px;
             height: 130px;
@@ -155,38 +157,31 @@
             height: 100%;
             object-fit: cover;
         }
-        .tool-card h3 {
-            font-size: max(1.25rem, 110%);
-            margin-bottom: 0.25rem;
-            text-align: center;
-        }
-
-        .tool-subtitle {
-            font-size: max(1.15rem, 100%);
-            margin-bottom: 0.75rem;
-            text-align: center;
-        }
-
+       margin-bottom: 1.25rem;
+.tool-subtitle {
+  font-size: max(1.15rem, 100%);
+  margin-bottom: 0.75rem;
+  text-align: center;
+}
         .tool-divider {
             width: 40px;
             height: 2px;
             margin: 0.5rem auto 1rem auto;
         }
-
-        .tool-description {
-            text-align: justify;
-            margin-bottom: 1.5rem;
-            flex-grow: 1;
-        }
-
-        .tool-card .tool-link {
-            display: inline-block;
-            font-weight: bold;
-            text-decoration: none;
-            text-align: center;
-            line-height: 1.3;
-        }
-
+.tool-description {
+  align-self: start;
+  width: 100%;
+  text-align: justify;
+  margin-bottom: 1.5rem;
+}
+.tool-card .tool-link {
+  align-self: end;
+  display: inline-block;
+  font-weight: bold;
+  text-decoration: none;
+  text-align: center;
+  line-height: 1.3;
+}
         /* Section 3: Learn More (Fluid Light Blue Block Canvas) */
         .learn-more-block {
             width: 100%;
@@ -242,12 +237,6 @@
             .signature-block {
                 text-align: center;
             }
-
-            .tools-grid {
-                grid-template-columns: 1fr;
-                gap: 3rem;
-            }
-
             .section-container, .learn-more-block {
                 padding: 3rem 5%;
             }
