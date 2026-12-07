@@ -317,30 +317,65 @@ body:not([data-modular-page="home"]) [data-modular-component="footer"] {
 .hawthorne-col-dark a {
   color: #ffffff !important;
 }
-/* Dark background theme -> light text */
-.dark-bg,
-.dark-bg h1,
-.dark-bg h2,
-.dark-bg h3,
-.dark-bg h4,
-.dark-bg p,
-.dark-bg div,
-.dark-bg span,
-.dark-bg a {
-  color: #ffffff;
+/* White text on dark backgrounds */
+body:not([data-modular-page="home"]) .dark-bg,
+body:not([data-modular-page="home"]) .dark-bg h1,
+body:not([data-modular-page="home"]) .dark-bg h2,
+body:not([data-modular-page="home"]) .dark-bg h3,
+body:not([data-modular-page="home"]) .dark-bg h4,
+body:not([data-modular-page="home"]) .dark-bg p,
+body:not([data-modular-page="home"]) .dark-bg div,
+body:not([data-modular-page="home"]) .dark-bg span,
+body:not([data-modular-page="home"]) .dark-bg li,
+body:not([data-modular-page="home"]) .dark-bg a,
+body:not([data-modular-page="home"]) .hawthorne-col-dark,
+body:not([data-modular-page="home"]) .hawthorne-col-dark h1,
+body:not([data-modular-page="home"]) .hawthorne-col-dark h2,
+body:not([data-modular-page="home"]) .hawthorne-col-dark h3,
+body:not([data-modular-page="home"]) .hawthorne-col-dark h4,
+body:not([data-modular-page="home"]) .hawthorne-col-dark p,
+body:not([data-modular-page="home"]) .hawthorne-col-dark div,
+body:not([data-modular-page="home"]) .hawthorne-col-dark span,
+body:not([data-modular-page="home"]) .hawthorne-col-dark li,
+body:not([data-modular-page="home"]) .hawthorne-col-dark a {
+  color: var(--theme-surface-white, #ffffff) !important;
 }
 
-/* Light background theme -> dark text */
-.light-bg,
-.light-bg h1,
-.light-bg h2,
-.light-bg h3,
-.light-bg h4,
-.light-bg p,
-.light-bg div,
-.light-bg span,
-.light-bg a {
-  color: #1a1a1a;
+/* Dark text on light backgrounds */
+body:not([data-modular-page="home"]) .light-bg,
+body:not([data-modular-page="home"]) .light-bg h1,
+body:not([data-modular-page="home"]) .light-bg h2,
+body:not([data-modular-page="home"]) .light-bg h3,
+body:not([data-modular-page="home"]) .light-bg h4,
+body:not([data-modular-page="home"]) .light-bg p,
+body:not([data-modular-page="home"]) .light-bg div,
+body:not([data-modular-page="home"]) .light-bg span,
+body:not([data-modular-page="home"]) .light-bg li,
+body:not([data-modular-page="home"]) .light-bg a,
+body:not([data-modular-page="home"]) .hawthorne-inner-white,
+body:not([data-modular-page="home"]) .hawthorne-inner-white h1,
+body:not([data-modular-page="home"]) .hawthorne-inner-white h2,
+body:not([data-modular-page="home"]) .hawthorne-inner-white h3,
+body:not([data-modular-page="home"]) .hawthorne-inner-white h4,
+body:not([data-modular-page="home"]) .hawthorne-inner-white p,
+body:not([data-modular-page="home"]) .hawthorne-inner-white div,
+body:not([data-modular-page="home"]) .hawthorne-inner-white span,
+body:not([data-modular-page="home"]) .hawthorne-inner-white li,
+body:not([data-modular-page="home"]) .hawthorne-inner-white a,
+body:not([data-modular-page="home"]) .hawthorne-col-light,
+body:not([data-modular-page="home"]) .hawthorne-col-light h1,
+body:not([data-modular-page="home"]) .hawthorne-col-light h2,
+body:not([data-modular-page="home"]) .hawthorne-col-light h3,
+body:not([data-modular-page="home"]) .hawthorne-col-light h4,
+body:not([data-modular-page="home"]) .hawthorne-col-light p,
+body:not([data-modular-page="home"]) .hawthorne-col-light div,
+body:not([data-modular-page="home"]) .hawthorne-col-light span,
+body:not([data-modular-page="home"]) .hawthorne-col-light li,
+body:not([data-modular-page="home"]) .hawthorne-col-light a,
+body:not([data-modular-page="home"]) .anatomy-section,
+body:not([data-modular-page="home"]) .anatomy-section h1,
+body:not([data-modular-page="home"]) .anatomy-section .anatomy-label-item {
+  color: var(--theme-text-dark, #1a1a1a) !important;
 }
 /* White text on dark backgrounds */
 .dark-bg,
