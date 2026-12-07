@@ -317,7 +317,7 @@ body:not([data-modular-page="home"]) [data-modular-component="footer"] {
 .hawthorne-col-dark a {
   color: #ffffff !important;
 }
-/* White text on dark-background containers */
+/* White text ONLY on dark-background containers */
 body:not([data-modular-page="home"]) .dark-bg,
 body:not([data-modular-page="home"]) .dark-bg h1,
 body:not([data-modular-page="home"]) .dark-bg h2,
@@ -342,12 +342,16 @@ body:not([data-modular-page="home"]) .hawthorne-news-title {
   color: var(--theme-surface-white, #ffffff) !important;
 }
 
-/* Keep .container transparent inside .dark-bg on non-home pages */
+/* Give .dark-bg sections a dark background and keep inner .container transparent */
+body:not([data-modular-page="home"]) .dark-bg {
+  background-color: var(--theme-dark-blue, #343F64) !important;
+}
+
 body:not([data-modular-page="home"]) .dark-bg .container {
   background-color: transparent !important;
 }
 
-/* Dark text on light-background containers */
+/* Dark text ONLY on light-background containers */
 body:not([data-modular-page="home"]) .light-bg,
 body:not([data-modular-page="home"]) .light-bg h1,
 body:not([data-modular-page="home"]) .light-bg h2,
@@ -384,17 +388,4 @@ body:not([data-modular-page="home"]) .hawthorne-col-light a {
 /* Keep form labels dark inside light form areas */
 body:not([data-modular-page="home"]) .main-contact-form label {
   color: var(--theme-text-dark, #1a1a1a) !important;
-}
-body:not([data-modular-page="home"]) .dark-bg {
-  background-color: var(--theme-dark-blue, #343F64) !important;
-}
-body:not([data-modular-page="home"]) .dark-bg,
-body:not([data-modular-page="home"]) .dark-bg h1,
-body:not([data-modular-page="home"]) .dark-bg h2,
-body:not([data-modular-page="home"]) .dark-bg h3,
-body:not([data-modular-page="home"]) .dark-bg h4,
-body:not([data-modular-page="home"]) .dark-bg p,
-body:not([data-modular-page="home"]) .dark-bg span,
-body:not([data-modular-page="home"]) .dark-bg a {
-  color: var(--theme-surface-white, #ffffff) !important;
 }
