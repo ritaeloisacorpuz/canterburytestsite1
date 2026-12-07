@@ -402,3 +402,26 @@ body:not([data-modular-page="home"]) .hawthorne-col-dark .hawthorne-inner-white 
 body:not([data-modular-page="home"]) .hawthorne-col-dark .hawthorne-inner-white a {
   color: var(--theme-text-dark, #1a1a1a) !important;
 }
+/* Ensure text inside .hawthorne-inner-white is always dark on light background */
+.hawthorne-inner-white,
+.hawthorne-inner-white h1,
+.hawthorne-inner-white h2,
+.hawthorne-inner-white h3,
+.hawthorne-inner-white h4,
+.hawthorne-inner-white p,
+.hawthorne-inner-white div,
+.hawthorne-inner-white span,
+.hawthorne-inner-white li,
+.hawthorne-inner-white a,
+.hawthorne-col-dark .hawthorne-inner-white,
+.hawthorne-col-dark .hawthorne-inner-white h1,
+.hawthorne-col-dark .hawthorne-inner-white h2,
+.hawthorne-col-dark .hawthorne-inner-white h3,
+.hawthorne-col-dark .hawthorne-inner-white h4,
+.hawthorne-col-dark .hawthorne-inner-white p,
+.hawthorne-col-dark .hawthorne-inner-white div,
+.hawthorne-col-dark .hawthorne-inner-white span,
+.hawthorne-col-dark .hawthorne-inner-white li,
+.hawthorne-col-dark .hawthorne-inner-white a {
+  color: var(--theme-text-dark, #333333) !important;
+}
