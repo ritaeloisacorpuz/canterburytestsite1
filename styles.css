@@ -342,6 +342,11 @@ body:not([data-modular-page="home"]) .hawthorne-news-title {
   color: var(--theme-surface-white, #ffffff) !important;
 }
 
+/* Keep .container transparent inside .dark-bg on non-home pages */
+body:not([data-modular-page="home"]) .dark-bg .container {
+  background-color: transparent !important;
+}
+
 /* Dark text on light-background containers */
 body:not([data-modular-page="home"]) .light-bg,
 body:not([data-modular-page="home"]) .light-bg h1,
@@ -374,10 +379,6 @@ body:not([data-modular-page="home"]) .hawthorne-col-light span,
 body:not([data-modular-page="home"]) .hawthorne-col-light li,
 body:not([data-modular-page="home"]) .hawthorne-col-light a {
   color: var(--theme-text-dark, #1a1a1a) !important;
-}
-/* Keep .container transparent inside .dark-bg on non-home pages so dark backgrounds show */
-body:not([data-modular-page="home"]) .dark-bg .container {
-  background-color: transparent !important;
 }
 
 /* Keep form labels dark inside light form areas */
