@@ -389,3 +389,16 @@ body:not([data-modular-page="home"]) .hawthorne-col-light a {
 body:not([data-modular-page="home"]) .main-contact-form label {
   color: var(--theme-text-dark, #1a1a1a) !important;
 }
+/* Keep text dark inside .hawthorne-inner-white even when nested inside .hawthorne-col-dark */
+body:not([data-modular-page="home"]) .hawthorne-col-dark .hawthorne-inner-white,
+body:not([data-modular-page="home"]) .hawthorne-col-dark .hawthorne-inner-white h1,
+body:not([data-modular-page="home"]) .hawthorne-col-dark .hawthorne-inner-white h2,
+body:not([data-modular-page="home"]) .hawthorne-col-dark .hawthorne-inner-white h3,
+body:not([data-modular-page="home"]) .hawthorne-col-dark .hawthorne-inner-white h4,
+body:not([data-modular-page="home"]) .hawthorne-col-dark .hawthorne-inner-white p,
+body:not([data-modular-page="home"]) .hawthorne-col-dark .hawthorne-inner-white div,
+body:not([data-modular-page="home"]) .hawthorne-col-dark .hawthorne-inner-white span,
+body:not([data-modular-page="home"]) .hawthorne-col-dark .hawthorne-inner-white li,
+body:not([data-modular-page="home"]) .hawthorne-col-dark .hawthorne-inner-white a {
+  color: var(--theme-text-dark, #1a1a1a) !important;
+}
