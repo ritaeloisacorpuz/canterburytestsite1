@@ -317,3 +317,28 @@ body:not([data-modular-page="home"]) [data-modular-component="footer"] {
 .hawthorne-col-dark a {
   color: #ffffff !important;
 }
+/* Dark background theme -> light text */
+.dark-bg,
+.dark-bg h1,
+.dark-bg h2,
+.dark-bg h3,
+.dark-bg h4,
+.dark-bg p,
+.dark-bg div,
+.dark-bg span,
+.dark-bg a {
+  color: #ffffff;
+}
+
+/* Light background theme -> dark text */
+.light-bg,
+.light-bg h1,
+.light-bg h2,
+.light-bg h3,
+.light-bg h4,
+.light-bg p,
+.light-bg div,
+.light-bg span,
+.light-bg a {
+  color: #1a1a1a;
+}
