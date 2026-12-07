@@ -388,3 +388,13 @@ body:not([data-modular-page="home"]) .main-contact-form label {
 body:not([data-modular-page="home"]) .dark-bg {
   background-color: var(--theme-dark-blue, #343F64) !important;
 }
+body:not([data-modular-page="home"]) .dark-bg,
+body:not([data-modular-page="home"]) .dark-bg h1,
+body:not([data-modular-page="home"]) .dark-bg h2,
+body:not([data-modular-page="home"]) .dark-bg h3,
+body:not([data-modular-page="home"]) .dark-bg h4,
+body:not([data-modular-page="home"]) .dark-bg p,
+body:not([data-modular-page="home"]) .dark-bg span,
+body:not([data-modular-page="home"]) .dark-bg a {
+  color: var(--theme-surface-white, #ffffff) !important;
+}
