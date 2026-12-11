@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Integration of Margherita Pizza at Padi’s Point</title>
+    
+    <!-- 1. Link External Stylesheet for Look, Colors, Fonts, and Theme -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Internal Layout, Positioning, Margins, and Font Sizes (Structural Bones) -->
+    <style>
+        /* Structural CSS Reset & Default Rules for Modular Sizing/Layout */
+        p {
+            text-align: justify;
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 1.25rem;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            text-align: center;
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        h1 { font-size: 2.25rem; line-height: 1.2; }
+        h2 { font-size: 1.5rem; line-height: 1.3; }
+        h3 { font-size: 1.25rem; line-height: 1.4; }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            object-fit: cover;
+            object-position: center top;
+            display: block;
+        }
+
+        /* Container & Card Layouts */
+        .blog-container {
+            max-width: 850px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .blog-card {
+            border-style: solid;
+            border-width: 1px;
+            border-radius: 4px;
+            padding: 2.5rem 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .blog-nav {
+            font-size: 0.875rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Author Metadata */
+        .author-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 1.5rem;
+        }
+
+        .author-info {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 0.875rem;
+        }
+
+        .author-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+        }
+
+        /* Ratings & Views Header/Footer */
+        .rating-bar {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.875rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .star-icon {
+            font-size: 1rem;
+        }
+
+        /* Social Share & Meta Stats Bar */
+        .share-bar {
+            display: flex;
+            gap: 1.25rem;
+            margin: 2rem 0 1rem 0;
+            padding-bottom: 1.5rem;
+            border-bottom-style: solid;
+            border-bottom-width: 1px;
+        }
+
+        .meta-stats {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.875rem;
+        }
+
+        .meta-stats-left {
+            display: flex;
+            gap: 1rem;
+        }
+
+        /* Recent Posts Grid Layout */
+        .recent-posts-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 2.5rem 0 1rem 0;
+        }
+
+        .recent-posts-header h3 {
+            margin: 0;
+            text-align: left;
+        }
+
+        .recent-posts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .recent-post-card {
+            border-style: solid;
+            border-width: 1px;
+            border-radius: 4px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .recent-post-img {
+            width: 100%;
+            height: 180px;
+        }
+
+        .recent-post-body {
+            padding: 1.25rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            flex-grow: 1;
+        }
+
+        .recent-post-title {
+            font-size: 1.05rem;
+            text-align: left;
+            margin-top: 0;
+            margin-bottom: 1.5rem;
+        }
+
+        .recent-post-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.8rem;
+            padding-top: 0.75rem;
+            border-top-style: solid;
+            border-top-width: 1px;
+        }
+
+        .recent-post-metrics {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        /* Comment & Rating Input Box */
+        .comments-section {
+            border-style: solid;
+            border-width: 1px;
+            border-radius: 4px;
+            padding: 2.5rem 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .comments-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .comments-header h3 {
+            margin: 0;
+            text-align: left;
+        }
+
+        .comment-box {
+            border-style: solid;
+            border-width: 1px;
+            border-radius: 4px;
+            padding: 1.25rem;
+        }
+
+        .add-rating {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.875rem;
+            margin-bottom: 1rem;
+        }
+
+        .comment-input {
+            width: 100%;
+            border: none;
+            outline: none;
+            font-size: 0.95rem;
+            resize: vertical;
+            min-height: 60px;
+            background: transparent;
+        }
+
+        /* Tablet & Mobile Adjustments */
+        @media (max-width: 768px) {
+            .blog-card, .comments-section {
+                padding: 1.5rem 1.25rem;
+            }
+            .recent-posts-grid {
+                grid-template-columns: 1fr;
+            }
+            h1 { font-size: 1.75rem; }
+            h2 { font-size: 1.3rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 2. Header Placeholder -->
+    <div id="header-placeholder"></div>
+
+    <!-- Main Content Container -->
+    <main class="blog-container">
+        
+        <div class="blog-nav">
+            <a href="#" class="nav-link">All Posts</a>
+        </div>
+
+        <!-- Main Article Container -->
+        <article class="blog-card">
+            
+            <!-- Author Header -->
+            <div class="author-bar">
+                <div class="author-info">
+                    <img src="https://via.placeholder.com/40" alt="Eloisa Corpuz" class="author-avatar">
+                    <span>Eloisa Corpuz &bull; Aug 20 &bull; 2 min read</span>
+                </div>
+                <button class="icon-btn" aria-label="More options">&#8942;</button>
+            </div>
+
+            <!-- Title -->
+            <h1>The Integration of Margherita Pizza at Padi’s Point</h1>
+
+            <!-- Rating -->
+            <div class="rating-bar">
+                <span class="star-rating">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span>No ratings yet</span>
+            </div>
+
+            <!-- Content -->
+            <p> Just like carbonara and lasagna, pizza will always remain in the hearts of the Filipino gustatory landscape. One may think of Greenwich, Shakey’s, and Domino’s as household names of pizza chains in the country. Although this is the case, Padi’s Point also offers Italian selections like the classic Margherita pizza.</p>
+           <p>Originating in Naples, Italy, the Margherita pizza was conceptualized for an Italian monarch named Queen Margherita of Savoy in 1889. Back in the day, pizzas were regarded by Italians as food items for the marginalized sector. Members of the Italian aristocracy were initially very wary of consuming this recipe on their dinner tables because it was widely tagged as poison. The pre-Margherita pizza typically contained tomatoes, cheese, garlic, and salt—which were affordable to the average Italian household. To the peasant majority in Naples, consuming pizzas right at their kitchens and dining tables was already a relief from starvation, making these a household staple.</p> 
+            <p>A woman highly accustomed to elite, gourmet meals, Queen Margherita outgrew the taste of French cuisine. This scenario, therefore, motivated her to pivot to the diet of her subjects for a change. She and her husband, King Umberto I, strolled around Naples to observe the accustomed practices of their citizens. Both learned about the daily consumption of pizzas or flatbreads among Naples’ majority population. Hence, Queen Margherita tapped Naples baker Raffaele Esposito to craft a pizza recipe dedicated to her. Fortunately, he agreed to take on the culinary assignment by integrating tomatoes (red), basil leaves (green), and mozzarella cheese (white) as a tribute to the Italian flag. Upon presentation before Her Majesty in 1889, she tasted the perfect concoction of these three ingredients into one large circular flatbread and gave it a seal of approval. Due to this, she officially minted the Margherita pizza as a royally endorsed dish, making it a legitimate dish that was void of any intoxication. This prototype paved the way for the succeeding iterations of pizza, like pepperoni, sausage, and Shakey’s Manager’s Choice, to be accepted as edible staples of international food culture.
+
+</p>
+            <p> Padi’s Point, as any Filipino party club attendee knows, serves as one of the country’s prominent names in disco-themed dining. Established in 1992, the renowned bar-themed chain began its operations right at the heartland of the uphill side of Antipolo, Rizal Province. This is courtesy of the competent mind and the vision of Vicente Padilla Jr., which emphasized an avenue for young Filipinos (typically in their 20s and 30s) to hang out with their groups of friends during Friday nights and weekends. Actually, the venue where this photo was taken was at its very first branch, where it was incredibly conducive to viewing the skyline of Metro Manila’s bustling business districts. Diners may carry their cameras and binoculars as a way to enjoy the panoramic views of Ortigas Center and even the Makati Central Business District. Other than sightseeing Manila’s urban areas from a remote distance, they can zoom in their lenses on the fresh green leaves surrounding the narra and coconut trees below this Antipolo branch. From there, they can immerse themselves in the natural beauty of Philippine environmental life beyond the horns and smoke pipes of vehicles and the fast-paced walking rhythms of the metro area’s daily commuters.</p>
+            <!-- Social Sharing -->
+            <div class="share-bar">
+                <a href="#" class="social-icon" aria-label="Share on Facebook">f</a>
+                <a href="#" class="social-icon" aria-label="Share on X">X</a>
+                <a href="#" class="social-icon" aria-label="Share on LinkedIn">in</a>
+                <a href="#" class="social-icon" aria-label="Copy link">&#128279;</a>
+            </div>
+
+            <!-- Post Footer Meta -->
+            <div class="meta-stats">
+                <div class="meta-stats-left">
+                    <span>5 views</span>
+                    <span>0 comments</span>
+                </div>
+                <div>
+                    <button class="like-btn" aria-label="Like post">&#9825;</button>
+                </div>
+            </div>
+
+        </article>
+
+    </main>
+
+    <!-- 3. Footer Placeholder -->
+    <div id="footer-placeholder"></div>
+
+    <!-- 4. Loader Script -->
+    <script src="include.js"></script>
+
+</body>
+</html>
