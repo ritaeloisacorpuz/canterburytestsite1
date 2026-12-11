@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Red Mango Blog @ myCarboLoad</title>
+  
+  <!-- Structural Rule 1: Link external stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    /* ==========================================================================
+       SAFETY & BLOG PAGE STRUCTURAL LAYOUT & FONT SIZES (THE BONES)
+       Strictly layout, grid/flex structure, spacing, positioning, and font sizes.
+       No font types, color themes, or hardcoded color rules.
+       ========================================================================== */
+
+    /* Default Alignments */
+    p {
+      text-align: justify;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      text-align: center;
+    }
+    img {
+      object-position: center top;
+      object-fit: cover;
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Main Layout Containers */
+    .latest-container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px 80px 20px;
+    }
+
+    .page-main-title {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 30px;
+    }
+
+    .grid-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    .article-col {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    /* Cards Structure */
+    .article-card {
+      padding: 30px 25px;
+      border-width: 1px;
+      border-style: solid;
+      border-radius: 6px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .article-title {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+      line-height: 1.3;
+    }
+
+    .image-frame {
+      margin: 15px 0;
+    }
+
+    .image-frame img {
+      width: 100%;
+      border-radius: 4px;
+    }
+
+    .pr-link {
+      display: block;
+      text-align: center;
+      font-size: 0.9rem;
+      margin: 10px 0 20px 0;
+      text-decoration: underline;
+    }
+
+    .article-action-link {
+      display: block;
+      text-align: center;
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin: 15px 0;
+      text-decoration: underline;
+    }
+
+    .article-body p {
+      font-size: 0.92rem;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    /* Page-Specific Responsive Layout Breakpoints */
+    @media screen and (max-width: 850px) {
+      .grid-wrapper {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+    }
+  </style>
+</head>
+<body class="safety-page">
+
+  <!-- Structural Rule 2: Header Placeholder -->
+  <div id="header-placeholder"></div>
+
+  <!-- MAIN CONTENT: THE LATEST @ HAWTHORNE -->
+  <main class="latest-container">
+    <h1 class="page-main-title">myCarboLoad Blog</h1>
+    
+    <div class="grid-wrapper">
+      
+      <!-- LEFT COLUMN -->
+      <div class="article-col">
+        <article class="article-card card-light-themed">
+          <h2 class="article-title">The Chocolate-Coated Oreo-Chip Yoghurt Treat and the History of Red Mango and the Philippine Ice Cream Industry</h2>
+          
+          <div class="image-frame">
+            <img src="images/red-mango.jpg" alt="red-mango-icecream">
+          </div>
+          
+          <div class="article-body">
+            <p>Ice cream has been a staple in the Philippine confectionery market. Well-renowned local brands like Selecta and Magnolia have been endearing Filipino hearts and taste buds for decades. The former was founded in 1933 by the Arce family, while the latter made its mark in 1925 as San Miguel Corporation’s staple dairy line. Selecta’s current heartbrand logo is directly influenced by that of Wall’s, a multinational ice cream behemoth that hails from Great Britain. The current Selecta logo was adopted in the Philippine retail market in 1999. Interestingly, Nestlé did not venture into the ice cream industry until 1994, the year it collaborated with Magnolia. The latter was highly instrumental in imparting the fundamentals of ice cream production to the former, which specialized in milk-centered products like Bear Brand and Milo. Hence, the creation of the short-lived Magnolia-Nestlé brand, which lasted until 1998. Now that Nestle Philippines operates its very own ice cream department, the multinational giant already has the necessary instruments for producing and distributing ice cream tubs and cups at major supermarkets and convenience stores nationwide. Of course, the same thing applies to the other two giants, Magnolia and Selecta.
+
+</p>
+            <p>Consumers regularly encounter these prominent names from supermarkets, convenience stores, and mainstream media via advertisements. Apparently, these brands employ powerful marketing tactics centered around family-orientedness and the youthful endorsers and commercial models who make ice cream consumption an acceptable post-meal habit. However, not all consumers are aware of the humble origins of this cold-tempered dessert.</p>
+          </div>
+          <a href="underconstruction.html" class="article-action-link">Read our other Blogs</a>
+          
+          <div class="image-frame">
+            <img src="images/healthy-icecream.jpeg" alt="healthy-icecream">
+          </div>
+        </article>
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <div class="article-col">
+        
+        <!-- CARD 1: ACCENT DARK SHADE CARD -->
+        <article class="article-card card-dark-themed">
+          <h2 class="article-title">Red Mango Shots</h2>
+          
+          <div class="image-frame">
+            <img src="images/healthy-food-icecream.jpeg" alt="healhy-food-icecream">
+          </div>
+          
+          <div class="article-body">
+            <p>Red Mango</p>
+          </div>
+        </article>
+
+        <!-- CARD 2: LIGHT CARD -->
+        <article class="article-card card-light-themed">
+          <h2 class="article-title">Continue...</h2>
+          
+          <a href="blog.html" class="pr-link">Read our other Blogs</a>
+          
+          <div class="article-body">  
+            <p>In the Asian context, ice cream made its debut in civilizations like China. Within the years 618-907, the Tang Dynasty welcomed the idea of incorporating various types of milk of different herbivores (e.g., cow, buffalo, goat) into one creamy mixture. This concoction, when refrigerated properly with sufficient salted ice cubes, gave birth to the formulation of the ice cream we purchase and enjoy today. As seen in an ice cream’s baseline formulation, milk serves as the foundational ingredient in elevating ice cream as a worldwide dessert staple, which has been admired by millions of consumers across various generations.</p>
+            <p>Hailing from South Korea, Red Mango found its footing in the Philippines in 2009, seven years after its founding. Unlike the typical ice cream brands that offer high milk fat content flavors, this Asian brand opts to take the opposite route by introducing non-fat frozen yogurt to its worldwide market, including the Philippines. This nutritional intention is meant to promote a less guilty way of enjoying desserts after full-course meals for customers, especially those who are vulnerable to life-threatening diseases like diabetes. Other than the frozen yogurt itself, delectable toppings are integrated as ways to entice target audiences to customize their frozen treat experiences based on their taste preferences. Chocolate chip, Oreo cookie bits, mango, and cheesecake are the classic examples of topping options that Red Mango affords to frozen yogurt lovers in the Philippines, South Korea, and the broader dessert landscape.</p>
+            <p>TThe above photo contains the South Korean chain’s chocolate-coated and Oreo-dressed frozen yogurt, which was purchased at the Red Mango Eastwood branch located on the fourth floor. As expected, it had the usual yet tempting taste of chocolate, which was courtesy of the toppings I selected at that time. It was a pleasurable experience tasting the indulgence of the creaminess of yogurt and the lusciousness of chocolate in one cup.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Structural Rule 3: Footer Placeholder -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Structural Rule 4: Script Loader -->
+  <script src="include.js"></script>
+</body>
+</html>
