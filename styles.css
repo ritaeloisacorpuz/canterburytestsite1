@@ -557,3 +557,8 @@ footer {
 .mod-feature-header {
   background-color: transparent;
 }
+label,
+.form-label,
+.social-icon {
+  color: #ffffff;
+}
