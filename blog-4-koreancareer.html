@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Integration of Margherita Pizza at Padi’s Point</title>
+    
+    <!-- 1. Link External Stylesheet for Look, Colors, Fonts, and Theme -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Internal Layout, Positioning, Margins, and Font Sizes (Structural Bones) -->
+    <style>
+        /* Structural CSS Reset & Default Rules for Modular Sizing/Layout */
+        p {
+            text-align: justify;
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 1.25rem;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            text-align: center;
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        h1 { font-size: 2.25rem; line-height: 1.2; }
+        h2 { font-size: 1.5rem; line-height: 1.3; }
+        h3 { font-size: 1.25rem; line-height: 1.4; }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            object-fit: cover;
+            object-position: center top;
+            display: block;
+        }
+
+        /* Container & Card Layouts */
+        .blog-container {
+            max-width: 850px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .blog-card {
+            border-style: solid;
+            border-width: 1px;
+            border-radius: 4px;
+            padding: 2.5rem 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .blog-nav {
+            font-size: 0.875rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Author Metadata */
+        .author-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 1.5rem;
+        }
+
+        .author-info {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 0.875rem;
+        }
+
+        .author-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+        }
+
+        /* Ratings & Views Header/Footer */
+        .rating-bar {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.875rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .star-icon {
+            font-size: 1rem;
+        }
+
+        /* Social Share & Meta Stats Bar */
+        .share-bar {
+            display: flex;
+            gap: 1.25rem;
+            margin: 2rem 0 1rem 0;
+            padding-bottom: 1.5rem;
+            border-bottom-style: solid;
+            border-bottom-width: 1px;
+        }
+
+        .meta-stats {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.875rem;
+        }
+
+        .meta-stats-left {
+            display: flex;
+            gap: 1rem;
+        }
+
+        /* Recent Posts Grid Layout */
+        .recent-posts-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 2.5rem 0 1rem 0;
+        }
+
+        .recent-posts-header h3 {
+            margin: 0;
+            text-align: left;
+        }
+
+        .recent-posts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .recent-post-card {
+            border-style: solid;
+            border-width: 1px;
+            border-radius: 4px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .recent-post-img {
+            width: 100%;
+            height: 180px;
+        }
+
+        .recent-post-body {
+            padding: 1.25rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            flex-grow: 1;
+        }
+
+        .recent-post-title {
+            font-size: 1.05rem;
+            text-align: left;
+            margin-top: 0;
+            margin-bottom: 1.5rem;
+        }
+
+        .recent-post-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.8rem;
+            padding-top: 0.75rem;
+            border-top-style: solid;
+            border-top-width: 1px;
+        }
+
+        .recent-post-metrics {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        /* Comment & Rating Input Box */
+        .comments-section {
+            border-style: solid;
+            border-width: 1px;
+            border-radius: 4px;
+            padding: 2.5rem 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .comments-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .comments-header h3 {
+            margin: 0;
+            text-align: left;
+        }
+
+        .comment-box {
+            border-style: solid;
+            border-width: 1px;
+            border-radius: 4px;
+            padding: 1.25rem;
+        }
+
+        .add-rating {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.875rem;
+            margin-bottom: 1rem;
+        }
+
+        .comment-input {
+            width: 100%;
+            border: none;
+            outline: none;
+            font-size: 0.95rem;
+            resize: vertical;
+            min-height: 60px;
+            background: transparent;
+        }
+
+        /* Tablet & Mobile Adjustments */
+        @media (max-width: 768px) {
+            .blog-card, .comments-section {
+                padding: 1.5rem 1.25rem;
+            }
+            .recent-posts-grid {
+                grid-template-columns: 1fr;
+            }
+            h1 { font-size: 1.75rem; }
+            h2 { font-size: 1.3rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 2. Header Placeholder -->
+    <div id="header-placeholder"></div>
+
+    <!-- Main Content Container -->
+    <main class="blog-container">
+        
+        <div class="blog-nav">
+            <a href="#" class="nav-link">All Posts</a>
+        </div>
+
+        <!-- Main Article Container -->
+        <article class="blog-card">
+            
+            <!-- Author Header -->
+            <div class="author-bar">
+                <div class="author-info">
+                    <img src="https://via.placeholder.com/40" alt="Eloisa Corpuz" class="author-avatar">
+                    <span>Eloisa Corpuz &bull; Aug 20 &bull; 2 min read</span>
+                </div>
+                <button class="icon-btn" aria-label="More options">&#8942;</button>
+            </div>
+
+            <!-- Title -->
+            <h1>The Integration of Margherita Pizza at Padi’s Point</h1>
+
+            <!-- Rating -->
+            <div class="rating-bar">
+                <span class="star-rating">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span>No ratings yet</span>
+            </div>
+
+            <!-- Content -->
+              <h3>Adult Learning is harder in English Language Acquisition</h3>
+              <p class="hawthorne-center-link"><a href="#" class="hawthorne-pr-link">Visit the website: www.mybiblioteque.com</a></p>
+
+            <p> Acquiring English in adulthood is fundamentally different from absorbing a native language at home as a child. Young learners build language naturally while their linguistic frameworks are still forming, with very little prior speech conditioning to unlearn. Adults, by contrast, bring years of established mental habits, native-language sentence patterns, and familiar sound systems into every lesson—and when your first language belongs to a completely different linguistic family without a Roman alphabet ( like those of Japanese, Chinese and Korean languages) those hurdles multiply even further.
+</p>
+              <h4><strong>Why Learning a New Language is Harder for Adults </strong>
+</h4>
+              <p><Strong> Cognitive Fossilization: </Strong> Decades of speaking a first language create deeply ingrained mental habits. Unfamiliar word order, literal translation shortcuts, non-Roman alphabet reading and writing patterns and non-native sounds require deliberate restructuring rather than passive exposure.
+</p>
+              <p> <strong> Performance Anxiety: </strong> Adults are often far more self-conscious than children. When you grew up speaking a language that does not use the roman alphabet, like in the case of Japanese, Korean and Chinese people, the fear of mispronouncing unfamiliar sounds or making visible mistakes frequently holds you back from speaking up and practicing consistently.
+</p>
+              <p> <strong> Limits of One-Size-Fits-All Classes: </strong> Standard programs and generic tutoring often treat recurring errors as mere carelessness. Pushing broad grammar rules or scripted conversation topics rarely resolves the exact script, sound and structural bottlenecks an adult from a different language family faces.
+</p>
+              <h4> <strong> How Canterbury Global Academy Bridges the Adult Learning Gap </strong> </h4>
+              <p> Generic instruction leaves adult learners guessing which habits to fix first. Canterbury Global Academy replaces trial-and-error teaching with a tailor-fit curriculum built around your starting proficiency, personal goals, and learning style.
+</p>
+              <p> <strong> Targeted Diagnostics: </strong> Every program begins with an individualized assessment so your study plan focuses on what actually moves your fluency forward.
+</p>
+              <p> <strong> Structured Habit Remapping: </strong> Tutors work directly with your sentence mechanics, pronunciation challenges, and communication habits instead of forcing you into a rigid syllabus.
+</p>
+              <p> <strong> Low-Friction Practice Environment: </strong> Sessions are designed to build steady confidence and reduce hesitation so you can speak more naturally without fear of judgment.
+Turn a Steep Learning Curve Into Measurable Progress
+</p>
+              <h4> <strong> Turn a Steep Learning Curve Into Measurable Progress </strong>
+</h4>
+              <p> You do not need a generic classroom that ignores how adults actually learn. Start with an individualized assessment at Canterbury Global Academy and follow a customized English training plan built for real results.
+</p>
+  <!-- Social Sharing -->
+            <div class="share-bar">
+                <a href="#" class="social-icon" aria-label="Share on Facebook">f</a>
+                <a href="#" class="social-icon" aria-label="Share on X">X</a>
+                <a href="#" class="social-icon" aria-label="Share on LinkedIn">in</a>
+                <a href="#" class="social-icon" aria-label="Copy link">&#128279;</a>
+            </div>
+
+            <!-- Post Footer Meta -->
+            <div class="meta-stats">
+                <div class="meta-stats-left">
+                    <span>5 views</span>
+                    <span>0 comments</span>
+                </div>
+                <div>
+                    <button class="like-btn" aria-label="Like post">&#9825;</button>
+                </div>
+            </div>
+
+        </article>
+
+    </main>
+
+    <!-- 3. Footer Placeholder -->
+    <div id="footer-placeholder"></div>
+
+    <!-- 4. Loader Script -->
+    <script src="include.js"></script>
+
+</body>
+</html>
