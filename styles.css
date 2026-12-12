@@ -425,3 +425,132 @@ body:not([data-modular-page="home"]) .hawthorne-col-dark .hawthorne-inner-white 
 .hawthorne-col-dark .hawthorne-inner-white a {
   color: var(--theme-text-dark, #333333) !important;
 }
+/* ==========================================================================
+   MODULAR THEME, FONT FAMILIES & RESPONSIVE RULES (styles.css)
+   No layout geometry or font-size rules belong here.
+   ========================================================================== */
+
+:root {
+  --bg-page: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-accent-bar: #3d311e;
+  --text-primary: #1c1c1c;
+  --text-muted: #4a4a4a;
+  --text-inverse: #ffffff;
+  --border-subtle: #2b2b2b;
+  --font-heading: Georgia, "Times New Roman", Times, serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+html,
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6,
+.mod-main-heading {
+  font-family: var(--font-heading);
+  color: var(--text-primary);
+}
+
+.mod-kicker,
+.mod-subhead,
+.mod-copy-column p,
+.mod-cta-link,
+.mod-subnav-item {
+  font-family: var(--font-body);
+  color: var(--text-primary);
+}
+
+.mod-kicker {
+  color: var(--text-muted);
+}
+
+.mod-subnav-bar {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.mod-subnav-item {
+  border-right: 1px solid var(--border-subtle);
+}
+
+.mod-subnav-item:last-child {
+  border-right: none;
+}
+
+/* Shared header/footer theme hooks */
+#header-placeholder,
+#footer-placeholder,
+header,
+footer {
+  font-family: var(--font-body);
+  color: var(--text-primary);
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Rules: Tablets, iPads, Phones & E-Readers / Kindle
+   -------------------------------------------------------------------------- */
+
+/* Tablets & iPads (landscape/portrait) */
+@media (max-width: 1024px) {
+  .mod-split-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mod-feature-image {
+    height: auto;
+    max-height: 540px;
+  }
+
+  .mod-subnav-bar {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Mobile phones & compact viewports */
+@media (max-width: 767px) {
+  .mod-page-shell {
+    padding: 32px 16px 48px;
+  }
+
+  .mod-split-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .mod-copy-column p {
+    text-align: left;
+  }
+
+  .mod-feature-image {
+    height: auto;
+    max-height: 420px;
+  }
+
+  .mod-subnav-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .mod-subnav-item {
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .mod-subnav-item:last-child {
+    border-bottom: none;
+  }
+}
+
+/* Kindle / E-ink / High-contrast or monochrome reading viewports */
+@media (monochrome), (prefers-contrast: more) {
+  :root {
+    --bg-page: #ffffff;
+    --bg-surface: #ffffff;
+    --text-primary: #000000;
+    --text-muted: #000000;
+    --border-subtle: #000000;
+  }
+}
