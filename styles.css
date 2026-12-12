@@ -554,3 +554,6 @@ footer {
     --border-subtle: #000000;
   }
 }
+.mod-feature-header {
+  background-color: transparent;
+}
