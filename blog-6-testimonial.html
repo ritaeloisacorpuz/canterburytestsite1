@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why Adult Koreans Find it Hard to Learn English </title>
+    
+    <!-- 1. Link External Stylesheet for Look, Colors, Fonts, and Theme -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Internal Layout, Positioning, Margins, and Font Sizes (Structural Bones) -->
+    <style>
+        /* Structural CSS Reset & Default Rules for Modular Sizing/Layout */
+        p {
+            text-align: justify;
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 1.25rem;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            text-align: center;
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        h1 { font-size: 2.25rem; line-height: 1.2; }
+        h2 { font-size: 1.5rem; line-height: 1.3; }
+        h3 { font-size: 1.25rem; line-height: 1.4; }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            object-fit: cover;
+            object-position: center top;
+            display: block;
+        }
+
+        /* Container & Card Layouts */
+        .blog-container {
+            max-width: 850px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .blog-card {
+            border-style: solid;
+            border-width: 1px;
+            border-radius: 4px;
+            padding: 2.5rem 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .blog-nav {
+            font-size: 0.875rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Author Metadata */
+        .author-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 1.5rem;
+        }
+
+        .author-info {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 0.875rem;
+        }
+
+        .author-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+        }
+
+        /* Ratings & Views Header/Footer */
+        .rating-bar {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.875rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .star-icon {
+            font-size: 1rem;
+        }
+
+        /* Social Share & Meta Stats Bar */
+        .share-bar {
+            display: flex;
+            gap: 1.25rem;
+            margin: 2rem 0 1rem 0;
+            padding-bottom: 1.5rem;
+            border-bottom-style: solid;
+            border-bottom-width: 1px;
+        }
+
+        .meta-stats {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.875rem;
+        }
+
+        .meta-stats-left {
+            display: flex;
+            gap: 1rem;
+        }
+
+        /* Recent Posts Grid Layout */
+        .recent-posts-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 2.5rem 0 1rem 0;
+        }
+
+        .recent-posts-header h3 {
+            margin: 0;
+            text-align: left;
+        }
+
+        .recent-posts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .recent-post-card {
+            border-style: solid;
+            border-width: 1px;
+            border-radius: 4px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .recent-post-img {
+            width: 100%;
+            height: 180px;
+        }
+
+        .recent-post-body {
+            padding: 1.25rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            flex-grow: 1;
+        }
+
+        .recent-post-title {
+            font-size: 1.05rem;
+            text-align: left;
+            margin-top: 0;
+            margin-bottom: 1.5rem;
+        }
+
+        .recent-post-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.8rem;
+            padding-top: 0.75rem;
+            border-top-style: solid;
+            border-top-width: 1px;
+        }
+
+        .recent-post-metrics {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        /* Comment & Rating Input Box */
+        .comments-section {
+            border-style: solid;
+            border-width: 1px;
+            border-radius: 4px;
+            padding: 2.5rem 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .comments-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .comments-header h3 {
+            margin: 0;
+            text-align: left;
+        }
+
+        .comment-box {
+            border-style: solid;
+            border-width: 1px;
+            border-radius: 4px;
+            padding: 1.25rem;
+        }
+
+        .add-rating {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.875rem;
+            margin-bottom: 1rem;
+        }
+
+        .comment-input {
+            width: 100%;
+            border: none;
+            outline: none;
+            font-size: 0.95rem;
+            resize: vertical;
+            min-height: 60px;
+            background: transparent;
+        }
+
+        /* Tablet & Mobile Adjustments */
+        @media (max-width: 768px) {
+            .blog-card, .comments-section {
+                padding: 1.5rem 1.25rem;
+            }
+            .recent-posts-grid {
+                grid-template-columns: 1fr;
+            }
+            h1 { font-size: 1.75rem; }
+            h2 { font-size: 1.3rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 2. Header Placeholder -->
+    <div id="header-placeholder"></div>
+
+    <!-- Main Content Container -->
+    <main class="blog-container">
+        
+        <div class="blog-nav">
+            <a href="#" class="nav-link">All Posts</a>
+        </div>
+
+        <!-- Main Article Container -->
+        <article class="blog-card">
+            
+            <!-- Author Header -->
+            <div class="author-bar">
+                <div class="author-info">
+                    <img src="https://via.placeholder.com/40" alt="Eloisa Corpuz" class="author-avatar">
+                    <span>Eloisa Corpuz &bull; Aug 20 &bull; 2 min read</span>
+                </div>
+                <button class="icon-btn" aria-label="More options">&#8942;</button>
+            </div>
+
+            <!-- Title -->
+            <h1>Why Adult Koreans Find it Hard to Learn English</h1>
+
+            <!-- Rating -->
+            <div class="rating-bar">
+                <span class="star-rating">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span>No ratings yet</span>
+            </div>
+
+            <!-- Content -->
+              <h3>Why Adult Koreans Find it Hard to Learn English</h3>
+              <p class="hawthorne-center-link"><a href="#" class="hawthorne-pr-link">Visit the website: www.mybiblioteque.com</a></p>
+
+           
+              <h4><strong>Learning English in Adulthood is Hard, and even Harder for Koreans </strong>
+</h4>
+              <p>Adults trying to Learn English when it is not their mother tounge always have a more difficult time than children. Ironically, language is one of the few things best learned as a child instead of as an adult. This is because unlike young learners who absorb languages naturally, adults rely heavily on established cognitive structures. But for Koreans, there's an even bigger hindrance in addition to that, because Korean phonetics and language structures are significantly different from English. This is the reason why adult learners of the English language, specially Korean adults, require customized curricula. </p>
+              <p>  Adults are often far more self-conscious than children. When you grew up speaking a language that does not use the roman alphabet, like in the case of Japanese, Korean and Chinese people, the fear of mispronouncing unfamiliar sounds or making visible mistakes frequently holds you back from speaking up and practicing consistently.
+</p>
+              <h4> <strong> Why is Learning English as a Korean Adult More Difficult than for other Nationalities? </strong> </h4>
+              <p> This fact is specially true for adult Korean speakers. Acquiring English fluency in adulthood when you are a Korean poses unique, amplified challenges because Korean and English belong to completely different language families. Adult learners face steep linguistic barriers such as transitioning from a Subject-Object-Verb (SOV) sentence order to English’s Subject-Verb-Object (SVO) layout, navigating an unfamiliar alphabet, and producing non-native phonetic sounds like "f," "v," and "th." Compounding these structural differences are cognitive fossilization—entrenched speech habits developed over decades, something that is more pronounced the older you are. Such difficulties compound into heightened performance anxiety, where the fear of making embarrassing mistakes often hinders verbal practice. And that is why adult Koreans find it hard to learn  English, even more difficult than usual, compared to other nationalities.</p>
+              <p> These deep-seated obstacles mean standard, generic English tutoring simply will not work for adult Korean students studying English. Conventional English language programs rely on rigid, one-size-fits-all curricula that treat errors as simple carelessness rather than systematic structural friction. Standard English tutors often push broad grammar rules and generic conversation topics, failing to address the precise phonetic bottlenecks, literal translation habits, and psychological hesitations unique to adult Korean learners. These issues are less pronounced in toddlers because their language structures are not yet completely formed and there is less to unlearn, which is the reason why  toddlers respond better to standardized curriculum. But for Adult Korean students, it will be specially difficult to master English through a standard approach. Forcing a standard curriculum to an adult Korean English student frequently leads to repetitive errors and frustration.</p>
+           
+              <h4> <strong> A Quick and Easy Solution to Korean English Students in their Adulthood</strong>
+</h4>
+              <p> The definitive solution lies in Canterbury’s customized curriculum. Recognizing that adult learners require a targeted strategy, Canterbury bypasses trial-and-error teaching by building a personalized learning module tailored directly to each student's specific baseline English proficiency, learning goals, and personality profile. Canterbury's expert tutors systematically dismantle structural hurdles—re-mapping sentence mechanics, providing gentle phonetic conditioning, and fostering a safe, encouraging environment that eliminates the fear of making mistakes. By directly bridging the linguistic gap between Korean and English through precise, individualized instruction, Canterbury turns a daunting adult learning curve into a direct, achievable path towards confident English language fluency in no time at all.</p>
+  <!-- Social Sharing -->
+            <div class="share-bar">
+                <a href="#" class="social-icon" aria-label="Share on Facebook">f</a>
+                <a href="#" class="social-icon" aria-label="Share on X">X</a>
+                <a href="#" class="social-icon" aria-label="Share on LinkedIn">in</a>
+                <a href="#" class="social-icon" aria-label="Copy link">&#128279;</a>
+            </div>
+
+            <!-- Post Footer Meta -->
+            <div class="meta-stats">
+                <div class="meta-stats-left">
+                    <span>5 views</span>
+                    <span>0 comments</span>
+                </div>
+                <div>
+                    <button class="like-btn" aria-label="Like post">&#9825;</button>
+                </div>
+            </div>
+
+        </article>
+
+    </main>
+
+    <!-- 3. Footer Placeholder -->
+    <div id="footer-placeholder"></div>
+
+    <!-- 4. Loader Script -->
+    <script src="include.js"></script>
+
+</body>
+</html>
