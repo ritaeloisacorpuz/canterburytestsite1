@@ -233,6 +233,51 @@
     img {
       object-position: center;
     }
+    /* Mobile Responsive Fix (Screens 768px and smaller) */
+    @media (max-width: 768px) {
+      .mod-page-shell {
+        padding: 32px 16px 48px;
+      }
+
+      .mod-contact-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        margin-bottom: 32px;
+      }
+
+      .mod-contact-info,
+      .mod-contact-form {
+        min-width: 0;
+      }
+
+      .mod-contact-brand {
+        text-align: center;
+      }
+
+      .mod-contact-details p,
+      .mod-form-status {
+        text-align: left;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+      }
+
+      .mod-contact-badge {
+        margin: 8px auto 0;
+      }
+
+      .mod-media-banner img {
+        height: auto;
+        max-height: 300px;
+      }
+
+      .mod-submit-row {
+        justify-content: stretch;
+      }
+
+      .mod-submit-btn {
+        width: 100%;
+      }
+    }
   </style>
 </head>
 <body>
