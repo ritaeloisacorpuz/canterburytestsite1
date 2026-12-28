@@ -171,6 +171,42 @@
     img {
       object-position: center;
     }
+    @media (max-width: 768px) {
+  .mod-subnav-bar {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin: 28px auto 0;
+  }
+
+  .mod-page-shell [class*="grid"],
+  .mod-page-shell [class*="row"],
+  .mod-page-shell [class*="two-col"],
+  .mod-page-shell [class*="split"],
+  .mod-page-shell [class*="layout"] {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 20px;
+  }
+
+  .mod-page-shell [class*="grid"] > *,
+  .mod-page-shell [class*="row"] > *,
+  .mod-page-shell [class*="two-col"] > *,
+  .mod-page-shell [class*="split"] > *,
+  .mod-page-shell [class*="layout"] > * {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .mod-page-shell p {
+    text-align: left;
+    overflow-wrap: break-word;
+  }
+
+  .mod-page-shell img {
+    max-width: 100%;
+    height: auto;
+  }
+}
   </style>
 </head>
 <body>
