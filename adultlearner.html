@@ -215,6 +215,30 @@
     height: auto;
   }
 }
+    /* Word-style wrap around the right-side photo */
+.mod-float-photo {
+  float: right;
+  width: 42%;
+  max-width: 380px;
+  margin: 4px 0 20px 28px;
+}
+
+.mod-float-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: center top;
+}
+
+@media (max-width: 768px) {
+  .mod-float-photo {
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 20px 0;
+  }
+}
   </style>
 </head>
 <body>
