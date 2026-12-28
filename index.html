@@ -317,11 +317,22 @@
 
       .hawthorne-col-light,
       .hawthorne-col-dark {
+        min-width: 0;
         padding: 28px 20px;
       }
 
-      p {
-        text-align: left;
+      .hawthorne-col-light p,
+      .hawthorne-col-dark p,
+      .hawthorne-inner-white p,
+      .main-content p {
+        text-align: left !important;
+        overflow-wrap: break-word;
+        word-break: normal;
+      }
+
+      /* Keep intentional link rows centered */
+      .hawthorne-center-link {
+        text-align: center !important;
       }
 
       .hero-section {
@@ -335,7 +346,7 @@
         width: 100%;
         max-width: 340px;
       }
-    }
+    }    
   </style>
 </head>
 <body data-modular-page="home">
