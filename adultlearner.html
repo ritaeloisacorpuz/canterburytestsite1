@@ -171,7 +171,7 @@
     img {
       object-position: center;
     }
-    @media (max-width: 768px) {
+   @media (max-width: 768px) {
   .mod-subnav-bar {
     grid-template-columns: 1fr;
     gap: 8px;
@@ -198,8 +198,16 @@
   }
 
   .mod-page-shell p {
-    text-align: left;
+    text-align: justify !important;
+    text-justify: inter-word;
+    hyphens: auto;
+    -webkit-hyphens: auto;
     overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .mod-page-shell .mod-subhead {
+    text-align: center !important;
   }
 
   .mod-page-shell img {
