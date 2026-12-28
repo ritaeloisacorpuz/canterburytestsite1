@@ -309,6 +309,33 @@
       object-fit: contain;
       padding: 6px;
     }
+    /* Mobile Responsive Fix (Screens 768px and smaller) */
+    @media (max-width: 768px) {
+      .hawthorne-two-col {
+        grid-template-columns: 1fr;
+      }
+
+      .hawthorne-col-light,
+      .hawthorne-col-dark {
+        padding: 28px 20px;
+      }
+
+      p {
+        text-align: left;
+      }
+
+      .hero-section {
+        align-items: center;
+        padding: 40px 20px;
+        min-height: auto;
+      }
+
+      .hero-overlay-card,
+      .hero-social-bar {
+        width: 100%;
+        max-width: 340px;
+      }
+    }
   </style>
 </head>
 <body data-modular-page="home">
